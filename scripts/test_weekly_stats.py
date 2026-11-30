@@ -241,7 +241,9 @@ class WeeklyStatsTest(unittest.TestCase):
     def test_team_event_excluded_and_individual_final_kept(self):
         excluded = {row["event_id"] for row in self.report["meta"]["excluded_team_events"]}
         self.assertIn("official-expo2026-tokyo-3on3", excluded)
+        self.assertIn("official-expo2026-osaka-b-3on3", excluded)
         self.assertNotIn("official-expo2026-tokyo-1on1", excluded)
+        self.assertNotIn("official-expo2026-osaka-b-1on1", excluded)
         self.assertNotIn("jp-cs-2026-08-09-uc-osaka-matsuri", excluded)
         players = {
             deck["player"]
@@ -257,7 +259,17 @@ class WeeklyStatsTest(unittest.TestCase):
             for deck in group["decks"]
         }
         self.assertNotIn("official-expo2026-tokyo-3on3", ids)
+        self.assertNotIn("official-expo2026-osaka-b-3on3", ids)
         self.assertIn("official-expo2026-tokyo-1on1", ids)
+        self.assertIn("official-expo2026-osaka-b-1on1", ids)
+        osaka_players = {
+            deck["player"]
+            for week in self.japan["weeks"]
+            for group in week["groups"]
+            for deck in group["decks"]
+            if deck["event_id"] == "official-expo2026-osaka-b-1on1"
+        }
+        self.assertEqual(osaka_players, {"やまの", "隼人"})
 
     def test_attendance_uses_confirmed_count_not_capacity(self):
         seen = []

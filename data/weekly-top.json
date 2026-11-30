@@ -17,7 +17,7 @@
       "source": "https://github.com/yzRobo/gcg-api/blob/main/data/cards.json",
       "upstream": "Public snapshot of the official English Gundam Card Game card database via gcgapi. Types are used only to tell units from pilots, commands, bases and resources."
     },
-    "data_git_commit": "fe08311cf3be81fc66530418a6a9f6700c4785d1",
+    "data_git_commit": "a4fec38b8475d17b94b8865efd05772c9d235a96",
     "default_region": "日本",
     "duplicate_drops": [],
     "excluded_team_events": [
@@ -28,10 +28,18 @@
         "name": "WORLD CHAMPIONSHIPS 26-27 EXPO予選 3on3（GUNDAM CARD GAME EXPO 2026 東京会場）",
         "reason": "团队赛不纳入个人冠亚统计",
         "region": "日本"
+      },
+      {
+        "date": "2026-11-29",
+        "event_id": "official-expo2026-osaka-b-3on3",
+        "format": "3on3",
+        "name": "WORLD CHAMPIONSHIPS 26-27 EXPO予選 3on3（GUNDAM CARD GAME EXPO 2026 大阪B会場）",
+        "reason": "团队赛不纳入个人冠亚统计",
+        "region": "日本"
       }
     ],
-    "generated_at": "2026-11-29T19:57:41+08:00",
-    "generated_at_label": "2026-11-29 19:57 北京时间",
+    "generated_at": "2026-11-30T08:43:33+08:00",
+    "generated_at_label": "2026-11-30 08:43 北京时间",
     "generation_log": [
       {
         "fingerprint": "6b45887e4073c659a93452e4405c49807a1853dd786eede2d1d947da6a6f67b9",
@@ -137,6 +145,11 @@
         "fingerprint": "52f77ae518c536abe540ae230ec6c4df796e407418df56ae4e11ce7b728d5240",
         "generated_at": "2026-11-28T19:58:25+08:00",
         "japan_default_view": "week:2026-11-16"
+      },
+      {
+        "fingerprint": "fb5b267960b482a78c5e15d99cb0cfdacc6a121c0be49ea98eaa053fdf8fa248",
+        "generated_at": "2026-11-29T19:57:41+08:00",
+        "japan_default_view": "week:2026-11-23"
       }
     ],
     "generator": "scripts/build_weekly_stats.py",
@@ -151,7 +164,7 @@
       "上位样本不是全体参赛使用率",
       "代表图不是随机第一张，也不是按颜色各挑一张"
     ],
-    "out_of_scope_non_finalist_placements": 5,
+    "out_of_scope_non_finalist_placements": 7,
     "policy": "默认保守口径：名次有冲突的套不进入冠亚分母，也不改判成冠军。已独立核验的 5 套，TCG+ 展示亚军，但独立渠道写成双全胜或分桌冠军，或缺少亚军佐证。另有公开页把站点亚军标成優勝、且同场出现两名優勝的套，只按标签冲突隔离，尚未做独立店铺或选手原帖核验。gcg-stats 可能转引官方页，不算第二独立证据。",
     "quarantine_unmatched": [],
     "source_counts": {
@@ -176,8 +189,8 @@
         "region": "日本"
       },
       "data/japan-official.json": {
-        "events": 2,
-        "placements": 19,
+        "events": 4,
+        "placements": 35,
         "region": "日本"
       }
     },
@@ -186,7 +199,7 @@
       "data/eu.json": "b015ebe3791c599ffde5a179f0ded397804e49e9bf17ebcce33c9e914195fc84",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
       "data/japan-events.json": "e0ad06af08a5a42cd0d00e4e3075e877a529935fcf84af760b0961d78fd99fa4",
-      "data/japan-official.json": "a9219391066183e68f081eb4909e7fa7b0da859314315cb59fd1d735d259d1b8",
+      "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
       "scripts/data/card_names_zh.json": "1bb4b377df6bc59c40a1dd4431c46c43ba9a569931c23adec35c9a2833f1a6ec",
@@ -813,8 +826,8 @@
     },
     "日本": {
       "default_view": "week:2026-11-23",
-      "included_decks": 2792,
-      "included_events": 1404,
+      "included_decks": 2794,
+      "included_events": 1405,
       "max_date": "2026-11-29",
       "min_date": "2026-08-01",
       "region": "日本",
@@ -1471,7 +1484,7 @@
                   "group_size": 11
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.8%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
+                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.9%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -39259,7 +39272,7 @@
                   "group_size": 11
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.8%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
+                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.9%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -44303,18 +44316,18 @@
           "unconfirmed_decks": 14
         },
         {
-          "champions": 63,
+          "champions": 64,
           "chart_empty": false,
           "complete": true,
           "coverage_note": "周一至周日都在收录范围内，而且周日不晚于当前全部地区数据里的最晚赛事日。",
-          "denominator": 126,
+          "denominator": 128,
           "end": "2026-11-29",
-          "events": 63,
-          "group_total_sum": 126,
+          "events": 64,
+          "group_total_sum": 128,
           "groups": [
             {
               "ambiguous": false,
-              "champion": 21,
+              "champion": 22,
               "decks": [
                 {
                   "area": "中部",
@@ -44605,6 +44618,18 @@
                   "strong_event_id": "01M8GESYT3YDQ5NVYVQKSZPTHB"
                 },
                 {
+                  "area": "関西",
+                  "date": "2026-11-28",
+                  "event_id": "official-expo2026-osaka-b-1on1",
+                  "event_type": "OFFICIAL",
+                  "player": "やまの",
+                  "rank": 1,
+                  "source": "official-x",
+                  "source_url": "https://youtube.com/live/B1ISWkWh7Dk",
+                  "store": "EXPO予選 1on1 · 大阪B（ATCホール）",
+                  "strong_event_id": "official-expo2026-osaka-b-1on1"
+                },
+                {
                   "area": "中部",
                   "date": "2026-11-28",
                   "event_id": "ntcd-01M8GJ6W0BKDM7HFM35W4W8YP5",
@@ -44810,16 +44835,16 @@
                 }
               ],
               "name": "蓝白·强袭自由",
-              "percent": "32.5",
+              "percent": "32.8",
               "representative": {
                 "alternatives": [
                   {
                     "card_id": "GD04-068",
                     "card_type": "UNIT",
-                    "copies_sum": 148,
-                    "decks_with_card": 41,
+                    "copies_sum": 151,
+                    "decks_with_card": 42,
                     "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
-                    "group_size": 41,
+                    "group_size": 42,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
                   },
@@ -44829,7 +44854,7 @@
                     "copies_sum": 45,
                     "decks_with_card": 31,
                     "detail": "出现时平均只有 1.5 张，更像点缀而不是核心投入。",
-                    "group_size": 41,
+                    "group_size": 42,
                     "name_en": "Infinite Justice Gundam",
                     "reason_code": "low_copies"
                   },
@@ -44839,7 +44864,7 @@
                     "copies_sum": 4,
                     "decks_with_card": 1,
                     "detail": "瓦尔德菲尔德的村雨 GD05-003 是另一个已定义体系的核心，不用来给本组凑第二台。",
-                    "group_size": 41,
+                    "group_size": 42,
                     "name_en": "Waldfeld's Murasame",
                     "name_zh": "瓦尔德菲尔德的村雨",
                     "reason_code": "other_archetype_core"
@@ -44849,9 +44874,9 @@
                   {
                     "card_id": "GD05-002",
                     "card_type": "UNIT",
-                    "copies_sum": 164,
-                    "decks_with_card": 41,
-                    "group_size": 41,
+                    "copies_sum": 168,
+                    "decks_with_card": 42,
+                    "group_size": 42,
                     "level": 8,
                     "name_en": "Strike Freedom Gundam",
                     "name_zh": "强袭自由高达",
@@ -44860,20 +44885,20 @@
                   {
                     "card_id": "ST04-001",
                     "card_type": "UNIT",
-                    "copies_sum": 136,
-                    "decks_with_card": 40,
-                    "group_size": 41,
+                    "copies_sum": 140,
+                    "decks_with_card": 41,
+                    "group_size": 42,
                     "level": 5,
                     "name_en": "Aile Strike Gundam",
                     "role": "cooccurring_unit"
                   }
                 ],
                 "co_occurrence": {
-                  "decks": 40,
-                  "group_size": 41
+                  "decks": 41,
+                  "group_size": 42
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 强袭自由高达 GD05-002（41/41）。Aile Strike Gundam ST04-001 不在最低张数规则里，但在本组 40/41 套与核心同时出现，平均投入 3.4 张，体系外出现率 3.4%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。基拉·大和 GD05-081 是驾驶员（41/41 套），不用来补第二张图。"
+                "reason": "规则核心机体是 强袭自由高达 GD05-002（42/42）。Aile Strike Gundam ST04-001 不在最低张数规则里，但在本组 41/42 套与核心同时出现，平均投入 3.4 张，体系外出现率 3.4%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。基拉·大和 GD05-081 是驾驶员（42/42 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "蓝白",
@@ -44884,7 +44909,7 @@
                 "representative_card": "GD05-002"
               },
               "runner_up": 20,
-              "total": 41,
+              "total": 42,
               "unconfirmed": false
             },
             {
@@ -45096,6 +45121,18 @@
                   "strong_event_id": "01M8G4G04KVWM344E6K60610N1"
                 },
                 {
+                  "area": "関西",
+                  "date": "2026-11-28",
+                  "event_id": "official-expo2026-osaka-b-1on1",
+                  "event_type": "OFFICIAL",
+                  "player": "隼人",
+                  "rank": 2,
+                  "source": "official-x",
+                  "source_url": "https://youtube.com/live/B1ISWkWh7Dk",
+                  "store": "EXPO予選 1on1 · 大阪B（ATCホール）",
+                  "strong_event_id": "official-expo2026-osaka-b-1on1"
+                },
+                {
                   "area": "九州",
                   "date": "2026-11-29",
                   "event_id": "ntcd-01M8JPXRV58TYD44JVBXP3KZHX",
@@ -45217,15 +45254,15 @@
                 }
               ],
               "name": "红白·机动武斗传",
-              "percent": "21.4",
+              "percent": "21.9",
               "representative": {
                 "cards": [
                   {
                     "card_id": "GD05-033",
                     "card_type": "UNIT",
-                    "copies_sum": 108,
-                    "decks_with_card": 27,
-                    "group_size": 27,
+                    "copies_sum": 112,
+                    "decks_with_card": 28,
+                    "group_size": 28,
                     "level": 7,
                     "name_en": "Master Gundam",
                     "name_zh": "尊者高达",
@@ -45234,9 +45271,9 @@
                   {
                     "card_id": "GD05-066",
                     "card_type": "UNIT",
-                    "copies_sum": 108,
-                    "decks_with_card": 27,
-                    "group_size": 27,
+                    "copies_sum": 112,
+                    "decks_with_card": 28,
+                    "group_size": 28,
                     "level": 4,
                     "name_en": "Shining Gundam",
                     "name_zh": "闪光高达",
@@ -45244,11 +45281,11 @@
                   }
                 ],
                 "co_occurrence": {
-                  "decks": 27,
-                  "group_size": 27
+                  "decks": 28,
+                  "group_size": 28
                 },
                 "mode": "declared_core_pair",
-                "reason": "规则核心机体 尊者高达 GD05-033 与 闪光高达 GD05-066 在本组 27/27 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。多蒙·卡修 GD05-097 是驾驶员（27/27 套），不用来补第二张图。"
+                "reason": "规则核心机体 尊者高达 GD05-033 与 闪光高达 GD05-066 在本组 28/28 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。多蒙·卡修 GD05-097 是驾驶员（28/28 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -45259,8 +45296,8 @@
                 },
                 "representative_card": "GD05-033"
               },
-              "runner_up": 8,
-              "total": 27,
+              "runner_up": 9,
+              "total": 28,
               "unconfirmed": false
             },
             {
@@ -45461,7 +45498,7 @@
                 }
               ],
               "name": "绿紫·新吉翁",
-              "percent": "12.7",
+              "percent": "12.5",
               "representative": {
                 "alternatives": [
                   {
@@ -45631,7 +45668,7 @@
                 }
               ],
               "name": "蓝绿·ν高达",
-              "percent": "5.6",
+              "percent": "5.5",
               "representative": {
                 "cards": [
                   {
@@ -45756,7 +45793,7 @@
                 }
               ],
               "name": "绿紫·体系待确认",
-              "percent": "4.8",
+              "percent": "4.7",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。Char Aznable ST03-011 是驾驶员（5/6 套），不用来补第二张图。"
@@ -45843,7 +45880,7 @@
                 }
               ],
               "name": "蓝绿·体系待确认",
-              "percent": "4.8",
+              "percent": "4.7",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。Char Aznable ST03-011 是驾驶员（5/6 套），不用来补第二张图。"
@@ -45906,7 +45943,7 @@
                 }
               ],
               "name": "红白·ZZ高达",
-              "percent": "3.2",
+              "percent": "3.1",
               "representative": {
                 "alternatives": [
                   {
@@ -46024,7 +46061,7 @@
                 }
               ],
               "name": "红绿·体系待确认",
-              "percent": "2.4",
+              "percent": "2.3",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。"
@@ -46075,7 +46112,7 @@
                 }
               ],
               "name": "绿白·体系待确认",
-              "percent": "2.4",
+              "percent": "2.3",
               "representative": {
                 "cards": [
                   {
@@ -46154,7 +46191,7 @@
                 }
               ],
               "name": "蓝紫·巴巴托斯",
-              "percent": "2.4",
+              "percent": "2.3",
               "representative": {
                 "alternatives": [
                   {
@@ -46624,17 +46661,17 @@
             }
           ],
           "id": "week:2026-11-23",
-          "included_decks": 126,
+          "included_decks": 128,
           "isolated": [],
           "isolated_decks": 0,
           "kind": "week",
           "note": "",
           "quarantine": [],
           "quarantined_decks": 0,
-          "raw_decks": 126,
-          "raw_events": 63,
+          "raw_decks": 128,
+          "raw_events": 64,
           "region": "日本",
-          "runners_up": 63,
+          "runners_up": 64,
           "start": "2026-11-23",
           "sum_matches_denominator": true,
           "title": "2026-11-23 至 2026-11-29",

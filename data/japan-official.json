@@ -1447,5 +1447,1360 @@
         "caption": "東京会場 3on3 使用デッキ分布（官方速報値）：赤白25.5% / 緑紫23.0% / 青白13.1% / 青緑12.9% / 青紫10.9% / 青赤6.7%"
       }
     ]
+  },
+  {
+    "id": "official-expo2026-osaka-b-1on1",
+    "date": "2026-11-28",
+    "month": "2026-11",
+    "region_tag": "日本",
+    "event_type": "OFFICIAL",
+    "event_name": "WORLD CHAMPIONSHIPS 26-27 EXPO予選 1on1（GUNDAM CARD GAME EXPO 2026 大阪B会場）",
+    "store_name": "EXPO予選 1on1 · 大阪B（ATCホール）",
+    "area": "関西",
+    "format": "1on1",
+    "source": "official-x",
+    "source_url": "https://youtube.com/live/B1ISWkWh7Dk",
+    "sources": [
+      "https://youtube.com/live/B1ISWkWh7Dk",
+      "https://www.gundam-gcg.com/jp/events/WCS_EXPO_Qualifier_Nov.html",
+      "https://www.gundam-gcg.com/jp/events/EXPO_2026_OSAKA_Nov.html",
+      "https://x.com/GUNDAM_GCG_JP/status/2126625804650205468",
+      "https://x.com/GUNDAM_GCG_JP/status/2126625759624397205",
+      "https://x.com/GUNDAM_GCG_JP/status/2126625716318216318",
+      "https://x.com/GUNDAM_GCG_JP/status/2126626002952724924"
+    ],
+    "event_note": "Swiss 至少 7 轮后 Top16 淘汰赛。決勝トーナメント進出者16名使用デッキ（官方X）：青白ストライクフリーダム9 / 赤白モビルファイター4 / 赤白ZZ1 / 緑紫ネオ・ジオン1 / 青緑ロンド・ベル1。选手名以官方卡表图标题为准；「予選n位」为 Swiss 排名。未找到已确认实到人数。官方将半决赛负者一并称为 3 位。キクコ官方卡表图张数角标合计 53，按原图录入并待官方活动报告复核。",
+    "placements": [
+      {
+        "rank": 1,
+        "rank_label": "優勝",
+        "player_name": "やまの",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD06-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-001",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-081",
+            "count": 1
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-100",
+            "count": 1
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 3
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 2
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "官方卡表图标注「予選2位」。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126625804650205468",
+        "card_source": "官方X卡表图"
+      },
+      {
+        "rank": 2,
+        "rank_label": "準優勝",
+        "player_name": "隼人",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "deck_name": "赤白モビルファイターデッキ",
+        "cards": [
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "官方卡表图标注「予選16位」。官方图把 GD06-064 分成两个 2 张堆叠，已合并为 4。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126625759624397205",
+        "card_source": "官方X卡表图"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "キクコ",
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "deck_name": "緑紫ネオ・ジオンデッキ",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-053",
+            "count": 3
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-060",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-049",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-113",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-114",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "官方卡表图标注「予選6位」。官方图把 GD05-049、GD05-093 的分堆按同卡合并；图面张数角标合计 53（主卡组应为 50），按原图录入，待官方活动报告复核。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126625716318216318",
+        "card_source": "官方X卡表图"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "ンゴラド",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-015",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 2
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "ST04-012",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 3
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "官方卡表图标注「予選12位」。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126625716318216318",
+        "card_source": "官方X卡表图"
+      }
+    ],
+    "event_images": [
+      {
+        "src": "data/japan-official/2026-11-28-expo-osaka-b-1on1-usage.jpg",
+        "caption": "大阪B会場 1on1 決勝トーナメント進出者16名使用デッキ（官方）：青白ストライクフリーダム9 / 赤白モビルファイター4 / 赤白ZZ1 / 緑紫ネオ・ジオン1 / 青緑ロンド・ベル1"
+      }
+    ]
+  },
+  {
+    "id": "official-expo2026-osaka-b-3on3",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "region_tag": "日本",
+    "event_type": "OFFICIAL",
+    "event_name": "WORLD CHAMPIONSHIPS 26-27 EXPO予選 3on3（GUNDAM CARD GAME EXPO 2026 大阪B会場）",
+    "store_name": "EXPO予選 3on3 · 大阪B（ATCホール）",
+    "area": "関西",
+    "format": "3on3",
+    "source": "official-x",
+    "source_url": "https://youtube.com/live/Id9_7t-GJNE",
+    "sources": [
+      "https://youtube.com/live/Id9_7t-GJNE",
+      "https://www.gundam-gcg.com/jp/events/WCS_EXPO_Qualifier_Nov.html",
+      "https://www.gundam-gcg.com/jp/events/EXPO_2026_OSAKA_Nov.html",
+      "https://x.com/GUNDAM_GCG_JP/status/2126994579702559050",
+      "https://x.com/GUNDAM_GCG_JP/status/2126994223102886376",
+      "https://x.com/GUNDAM_GCG_JP/status/2126993914255266247",
+      "https://x.com/GUNDAM_GCG_JP/status/2126993276557557792",
+      "https://x.com/GUNDAM_GCG_JP/status/2126994737584574849"
+    ],
+    "event_note": "16 队淘汰赛（決勝T進出者48名）。使用デッキ（官方X）：赤白モビルファイター13 / 青白ストライクフリーダム12 / 緑紫ネオ・ジオン12 / 緑紫ジオン3 / 青白オーブ2 / その他6（青赤3、緑赤1、赤紫1、赤白1）。队名和成员以官方结果帖为准；「予選n位」为队伍 Swiss 排名。大阪B 页面只写明本场 1 位队伍获 JAPAN FINALS 邀请权，未写 2–4 位也获出场权。",
+    "placements": [
+      {
+        "rank": 1,
+        "rank_label": "優勝",
+        "player_name": "オバラ",
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "deck_name": "緑紫ジオンデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-093",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-054",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-030",
+            "count": 4
+          },
+          {
+            "card_id": "ST11-009",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-011",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-016",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-063",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-050",
+            "count": 1
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選11位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994579702559050",
+        "card_source": "官方X卡表图",
+        "team_name": "テルテル"
+      },
+      {
+        "rank": 1,
+        "rank_label": "優勝",
+        "player_name": "koi",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選11位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994579702559050",
+        "card_source": "官方X卡表图",
+        "team_name": "テルテル"
+      },
+      {
+        "rank": 1,
+        "rank_label": "優勝",
+        "player_name": "テルテル",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "deck_name": "赤白モビルファイターデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-128",
+            "count": 1
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選11位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994579702559050",
+        "card_source": "官方X卡表图",
+        "team_name": "テルテル"
+      },
+      {
+        "rank": 2,
+        "rank_label": "準優勝",
+        "player_name": "MOL53",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "deck_name": "赤白モビルファイターデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-128",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 1
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選9位。官方图 GD05-066 张数角标为 4。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994223102886376",
+        "card_source": "官方X卡表图",
+        "team_name": "大山Dynamite"
+      },
+      {
+        "rank": 2,
+        "rank_label": "準優勝",
+        "player_name": "yuuki",
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "deck_name": "緑紫ネオ・ジオンデッキ",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-009",
+            "count": 3
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-050",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-049",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 3
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選9位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994223102886376",
+        "card_source": "官方X卡表图",
+        "team_name": "大山Dynamite"
+      },
+      {
+        "rank": 2,
+        "rank_label": "準優勝",
+        "player_name": "アキ.",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 3
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選9位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126994223102886376",
+        "card_source": "官方X卡表图",
+        "team_name": "大山Dynamite"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "msk",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD06-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-081",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-120",
+            "count": 1
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "ST11-016",
+            "count": 3
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選5位。官方图 GD06-003 张数角标为 4。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993914255266247",
+        "card_source": "官方X卡表图",
+        "team_name": "スーパークレイジーzoo"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "あん肝",
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "deck_name": "緑紫ネオ・ジオンデッキ",
+        "cards": [
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-049",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-050",
+            "count": 1
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-054",
+            "count": 2
+          },
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 3
+          },
+          {
+            "card_id": "ST03-011",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選5位。官方图把同名卡不同画分成多个堆叠，已合并，合计 50。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993914255266247",
+        "card_source": "官方X卡表图",
+        "team_name": "スーパークレイジーzoo"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "かめたろう",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "deck_name": "赤白モビルファイターデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 2
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選5位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993914255266247",
+        "card_source": "官方X卡表图",
+        "team_name": "スーパークレイジーzoo"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "Yonyon",
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ],
+        "deck_name": "緑紫ネオ・ジオンデッキ",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-030",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-053",
+            "count": 1
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-049",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-114",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 4
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選10位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993276557557792",
+        "card_source": "官方X卡表图",
+        "team_name": "# なにやってんだあきら"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "あき",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ],
+        "deck_name": "赤白モビルファイターデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選10位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993276557557792",
+        "card_source": "官方X卡表图",
+        "team_name": "# なにやってんだあきら"
+      },
+      {
+        "rank": 3,
+        "rank_label": "ベスト4",
+        "player_name": "みそしょうゆ",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_name": "青白ストライクフリーダムデッキ",
+        "cards": [
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-100",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 3
+          }
+        ],
+        "list_pending": false,
+        "photo_note": "队伍 Swiss 予選10位。牌表来源：官方X公布的卡表图。",
+        "source_url": "https://x.com/GUNDAM_GCG_JP/status/2126993276557557792",
+        "card_source": "官方X卡表图",
+        "team_name": "# なにやってんだあきら"
+      }
+    ],
+    "event_images": [
+      {
+        "src": "data/japan-official/2026-11-29-expo-osaka-b-3on3-usage.jpg",
+        "caption": "大阪B会場 3on3 決勝T進出者48名使用デッキ（官方）：赤白モビルファイター13 / 青白ストライクフリーダム12 / 緑紫ネオ・ジオン12 / 緑紫ジオン3 / 青白オーブ2 / その他6（青赤3、緑赤1、赤紫1、赤白1）"
+      }
+    ]
   }
 ]

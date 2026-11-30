@@ -17,7 +17,7 @@
       "source": "https://github.com/yzRobo/gcg-api/blob/main/data/cards.json",
       "upstream": "Public snapshot of the official English Gundam Card Game card database via gcgapi. Types are used only to tell units from pilots, commands, bases and resources."
     },
-    "data_git_commit": "a4fec38b8475d17b94b8865efd05772c9d235a96",
+    "data_git_commit": "0ef26b418b298a5cd460f9052e830500b905ab42",
     "default_region": "日本",
     "duplicate_drops": [],
     "excluded_team_events": [
@@ -38,8 +38,8 @@
         "region": "日本"
       }
     ],
-    "generated_at": "2026-11-30T08:43:33+08:00",
-    "generated_at_label": "2026-11-30 08:43 北京时间",
+    "generated_at": "2026-11-30T19:55:54+08:00",
+    "generated_at_label": "2026-11-30 19:55 北京时间",
     "generation_log": [
       {
         "fingerprint": "6b45887e4073c659a93452e4405c49807a1853dd786eede2d1d947da6a6f67b9",
@@ -150,12 +150,17 @@
         "fingerprint": "fb5b267960b482a78c5e15d99cb0cfdacc6a121c0be49ea98eaa053fdf8fa248",
         "generated_at": "2026-11-29T19:57:41+08:00",
         "japan_default_view": "week:2026-11-23"
+      },
+      {
+        "fingerprint": "c4f80dd7db27962f8fd2137837a0d225897ef7d9923868357095b9760f436fb4",
+        "generated_at": "2026-11-30T08:43:33+08:00",
+        "japan_default_view": "week:2026-11-23"
       }
     ],
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1402,
-      "placements": 2811,
+      "events": 1406,
+      "placements": 2819,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -184,8 +189,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1402,
-        "placements": 2811,
+        "events": 1406,
+        "placements": 2819,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -198,7 +203,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "b015ebe3791c599ffde5a179f0ded397804e49e9bf17ebcce33c9e914195fc84",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "e0ad06af08a5a42cd0d00e4e3075e877a529935fcf84af760b0961d78fd99fa4",
+      "data/japan-events.json": "69f02213896e49f159368144a6b39cbca8bebdc3da4e85c769dffcae73598bf3",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -826,9 +831,9 @@
     },
     "日本": {
       "default_view": "week:2026-11-23",
-      "included_decks": 2794,
-      "included_events": 1405,
-      "max_date": "2026-11-29",
+      "included_decks": 2802,
+      "included_events": 1409,
+      "max_date": "2026-11-30",
       "min_date": "2026-08-01",
       "region": "日本",
       "special_windows": [
@@ -1429,7 +1434,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 40,
                     "decks_with_card": 11,
-                    "detail": "在本体系之外的卡表里出现率 35.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 35.3%，视为通用外挂，不作为代表。",
                     "group_size": 11,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -1484,7 +1489,7 @@
                   "group_size": 11
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.9%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
+                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 4.1%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -1763,7 +1768,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 12,
                     "decks_with_card": 4,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 5,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -2309,7 +2314,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 4,
                     "decks_with_card": 1,
-                    "detail": "在本体系之外的卡表里出现率 19.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 19.1%，视为通用外挂，不作为代表。",
                     "group_size": 1,
                     "name_en": "Gundam Gusion Rebake",
                     "reason_code": "generic_splash"
@@ -2389,7 +2394,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 3,
                     "decks_with_card": 1,
-                    "detail": "在本体系之外的卡表里出现率 36.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 36.2%，视为通用外挂，不作为代表。",
                     "group_size": 1,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -3323,7 +3328,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 27,
                     "decks_with_card": 9,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 11,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -5577,7 +5582,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 25,
                     "decks_with_card": 9,
-                    "detail": "在本体系之外的卡表里出现率 17.5%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 17.4%，视为通用外挂，不作为代表。",
                     "group_size": 10,
                     "name_en": "Strike Rouge (Ootori)",
                     "reason_code": "generic_splash"
@@ -5587,7 +5592,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 19,
                     "decks_with_card": 7,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 10,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -7867,7 +7872,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 29,
                     "decks_with_card": 11,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 14,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -8936,7 +8941,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 48,
                     "decks_with_card": 16,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 20,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -10784,7 +10789,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 25,
                     "decks_with_card": 8,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 9,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -11835,7 +11840,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 150,
                     "decks_with_card": 48,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 55,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -17778,7 +17783,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 133,
                     "decks_with_card": 43,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 49,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -19675,7 +19680,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 117,
                     "decks_with_card": 38,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 46,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -22987,7 +22992,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 247,
                     "decks_with_card": 74,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 86,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -27529,7 +27534,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 91,
                     "decks_with_card": 29,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 32,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -28991,7 +28996,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 13,
                     "decks_with_card": 4,
-                    "detail": "在本体系之外的卡表里出现率 14.3%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 14.2%，视为通用外挂，不作为代表。",
                     "group_size": 4,
                     "name_en": "Zeong",
                     "reason_code": "generic_splash"
@@ -30331,7 +30336,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 94,
                     "decks_with_card": 27,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 28,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -31568,7 +31573,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 47,
                     "decks_with_card": 12,
-                    "detail": "在本体系之外的卡表里出现率 30.8%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 30.7%，视为通用外挂，不作为代表。",
                     "group_size": 12,
                     "name_en": "Zaku Ⅱ",
                     "reason_code": "generic_splash"
@@ -33196,7 +33201,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 83,
                     "decks_with_card": 25,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 25,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -35813,7 +35818,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 28,
                     "decks_with_card": 9,
-                    "detail": "在本体系之外的卡表里出现率 14.3%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 14.2%，视为通用外挂，不作为代表。",
                     "group_size": 9,
                     "name_en": "Zeong",
                     "reason_code": "generic_splash"
@@ -36489,7 +36494,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 11,
                     "decks_with_card": 3,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 3,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -37081,7 +37086,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 33,
                     "decks_with_card": 10,
-                    "detail": "在本体系之外的卡表里出现率 14.3%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 14.2%，视为通用外挂，不作为代表。",
                     "group_size": 10,
                     "name_en": "Zeong",
                     "reason_code": "generic_splash"
@@ -37321,7 +37326,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 15,
                     "decks_with_card": 4,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 4,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -38782,7 +38787,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 52,
                     "decks_with_card": 17,
-                    "detail": "在本体系之外的卡表里出现率 14.3%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 14.2%，视为通用外挂，不作为代表。",
                     "group_size": 18,
                     "name_en": "Zeong",
                     "reason_code": "generic_splash"
@@ -39003,7 +39008,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 36,
                     "decks_with_card": 11,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 13,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -39217,7 +39222,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 40,
                     "decks_with_card": 11,
-                    "detail": "在本体系之外的卡表里出现率 35.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 35.3%，视为通用外挂，不作为代表。",
                     "group_size": 11,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -39272,7 +39277,7 @@
                   "group_size": 11
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 3.9%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
+                "reason": "规则核心机体是 ZZ高达 GD06-033（11/11）。双头龙高达（EW） GD06-064 不在最低张数规则里，但在本组 11/11 套与核心同时出现，平均投入 3.7 张，体系外出现率 4.1%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。Suletta Mercury ST13-012 是驾驶员（9/11 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -40247,7 +40252,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 4,
                     "decks_with_card": 1,
-                    "detail": "在本体系之外的卡表里出现率 19.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 19.1%，视为通用外挂，不作为代表。",
                     "group_size": 1,
                     "name_en": "Gundam Gusion Rebake",
                     "reason_code": "generic_splash"
@@ -40327,7 +40332,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 3,
                     "decks_with_card": 1,
-                    "detail": "在本体系之外的卡表里出现率 36.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 36.2%，视为通用外挂，不作为代表。",
                     "group_size": 1,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -41257,7 +41262,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 58,
                     "decks_with_card": 15,
-                    "detail": "在本体系之外的卡表里出现率 35.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 35.3%，视为通用外挂，不作为代表。",
                     "group_size": 15,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -41519,7 +41524,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 48,
                     "decks_with_card": 14,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 15,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -43379,7 +43384,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 72,
                     "decks_with_card": 21,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
                     "group_size": 21,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -43583,7 +43588,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 43,
                     "decks_with_card": 11,
-                    "detail": "在本体系之外的卡表里出现率 35.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 35.3%，视为通用外挂，不作为代表。",
                     "group_size": 11,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -43996,7 +44001,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 10,
                     "decks_with_card": 4,
-                    "detail": "在本体系之外的卡表里出现率 14.3%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 14.2%，视为通用外挂，不作为代表。",
                     "group_size": 4,
                     "name_en": "Zeong",
                     "reason_code": "generic_splash"
@@ -44316,18 +44321,18 @@
           "unconfirmed_decks": 14
         },
         {
-          "champions": 64,
+          "champions": 66,
           "chart_empty": false,
           "complete": true,
           "coverage_note": "周一至周日都在收录范围内，而且周日不晚于当前全部地区数据里的最晚赛事日。",
-          "denominator": 128,
+          "denominator": 132,
           "end": "2026-11-29",
-          "events": 64,
-          "group_total_sum": 128,
+          "events": 66,
+          "group_total_sum": 132,
           "groups": [
             {
               "ambiguous": false,
-              "champion": 22,
+              "champion": 23,
               "decks": [
                 {
                   "area": "中部",
@@ -44750,6 +44755,18 @@
                   "strong_event_id": "01M8K4N9F72TENHGR0HDXN4W8Y"
                 },
                 {
+                  "area": "関東",
+                  "date": "2026-11-29",
+                  "event_id": "ntcd-01M8KJBHV2YVNTK4P9PW43CN8B",
+                  "event_type": "NTC",
+                  "player": "イケダ",
+                  "rank": 1,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8KJBHV2YVNTK4P9PW43CN8B.html",
+                  "store": "FIVECARD坂戸店",
+                  "strong_event_id": "01M8KJBHV2YVNTK4P9PW43CN8B"
+                },
+                {
                   "area": "九州",
                   "date": "2026-11-29",
                   "event_id": "ntcd-01M8JTBC44JHW8NE5S31A1Y7AN",
@@ -44835,16 +44852,16 @@
                 }
               ],
               "name": "蓝白·强袭自由",
-              "percent": "32.8",
+              "percent": "32.6",
               "representative": {
                 "alternatives": [
                   {
                     "card_id": "GD04-068",
                     "card_type": "UNIT",
-                    "copies_sum": 151,
-                    "decks_with_card": 42,
-                    "detail": "在本体系之外的卡表里出现率 25.1%，视为通用外挂，不作为代表。",
-                    "group_size": 42,
+                    "copies_sum": 154,
+                    "decks_with_card": 43,
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
+                    "group_size": 43,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
                   },
@@ -44854,19 +44871,19 @@
                     "copies_sum": 45,
                     "decks_with_card": 31,
                     "detail": "出现时平均只有 1.5 张，更像点缀而不是核心投入。",
-                    "group_size": 42,
+                    "group_size": 43,
                     "name_en": "Infinite Justice Gundam",
                     "reason_code": "low_copies"
                   },
                   {
-                    "card_id": "GD05-003",
+                    "card_id": "GD06-003",
                     "card_type": "UNIT",
-                    "copies_sum": 4,
-                    "decks_with_card": 1,
-                    "detail": "瓦尔德菲尔德的村雨 GD05-003 是另一个已定义体系的核心，不用来给本组凑第二台。",
-                    "group_size": 42,
-                    "name_en": "Waldfeld's Murasame",
-                    "name_zh": "瓦尔德菲尔德的村雨",
+                    "copies_sum": 8,
+                    "decks_with_card": 2,
+                    "detail": "GQuuuuuuX（欧米茄展开） GD06-003 是另一个已定义体系的核心，不用来给本组凑第二台。",
+                    "group_size": 43,
+                    "name_en": "GQuuuuuuX (Omega Psycommu Released)",
+                    "name_zh": "GQuuuuuuX（欧米茄展开）",
                     "reason_code": "other_archetype_core"
                   }
                 ],
@@ -44874,9 +44891,9 @@
                   {
                     "card_id": "GD05-002",
                     "card_type": "UNIT",
-                    "copies_sum": 168,
-                    "decks_with_card": 42,
-                    "group_size": 42,
+                    "copies_sum": 172,
+                    "decks_with_card": 43,
+                    "group_size": 43,
                     "level": 8,
                     "name_en": "Strike Freedom Gundam",
                     "name_zh": "强袭自由高达",
@@ -44885,20 +44902,20 @@
                   {
                     "card_id": "ST04-001",
                     "card_type": "UNIT",
-                    "copies_sum": 140,
-                    "decks_with_card": 41,
-                    "group_size": 42,
+                    "copies_sum": 144,
+                    "decks_with_card": 42,
+                    "group_size": 43,
                     "level": 5,
                     "name_en": "Aile Strike Gundam",
                     "role": "cooccurring_unit"
                   }
                 ],
                 "co_occurrence": {
-                  "decks": 41,
-                  "group_size": 42
+                  "decks": 42,
+                  "group_size": 43
                 },
                 "mode": "observed_pair",
-                "reason": "规则核心机体是 强袭自由高达 GD05-002（42/42）。Aile Strike Gundam ST04-001 不在最低张数规则里，但在本组 41/42 套与核心同时出现，平均投入 3.4 张，体系外出现率 3.4%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。基拉·大和 GD05-081 是驾驶员（42/42 套），不用来补第二张图。"
+                "reason": "规则核心机体是 强袭自由高达 GD05-002（43/43）。Aile Strike Gundam ST04-001 不在最低张数规则里，但在本组 42/43 套与核心同时出现，平均投入 3.4 张，体系外出现率 3.4%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。基拉·大和 GD05-081 是驾驶员（43/43 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "蓝白",
@@ -44909,7 +44926,7 @@
                 "representative_card": "GD05-002"
               },
               "runner_up": 20,
-              "total": 42,
+              "total": 43,
               "unconfirmed": false
             },
             {
@@ -45217,6 +45234,30 @@
                   "strong_event_id": "01M8K4NAEX70PENDDNT9P2TJMG"
                 },
                 {
+                  "area": "関東",
+                  "date": "2026-11-29",
+                  "event_id": "ntcd-01M8KJBHV2YVNTK4P9PW43CN8B",
+                  "event_type": "NTC",
+                  "player": "nanajin",
+                  "rank": 2,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8KJBHV2YVNTK4P9PW43CN8B.html",
+                  "store": "FIVECARD坂戸店",
+                  "strong_event_id": "01M8KJBHV2YVNTK4P9PW43CN8B"
+                },
+                {
+                  "area": "関西",
+                  "date": "2026-11-29",
+                  "event_id": "ntcd-01M8KS7B5NGNJFEV6Y8RCZSYTR",
+                  "event_type": "NTC",
+                  "player": "sora!!",
+                  "rank": 2,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8KS7B5NGNJFEV6Y8RCZSYTR.html",
+                  "store": "カードショップラフテリア",
+                  "strong_event_id": "01M8KS7B5NGNJFEV6Y8RCZSYTR"
+                },
+                {
                   "area": "九州",
                   "date": "2026-11-29",
                   "event_id": "ntcd-01M8K4KYRQFZE3RXENGX4EDC1K",
@@ -45254,15 +45295,15 @@
                 }
               ],
               "name": "红白·机动武斗传",
-              "percent": "21.9",
+              "percent": "22.7",
               "representative": {
                 "cards": [
                   {
                     "card_id": "GD05-033",
                     "card_type": "UNIT",
-                    "copies_sum": 112,
-                    "decks_with_card": 28,
-                    "group_size": 28,
+                    "copies_sum": 120,
+                    "decks_with_card": 30,
+                    "group_size": 30,
                     "level": 7,
                     "name_en": "Master Gundam",
                     "name_zh": "尊者高达",
@@ -45271,9 +45312,9 @@
                   {
                     "card_id": "GD05-066",
                     "card_type": "UNIT",
-                    "copies_sum": 112,
-                    "decks_with_card": 28,
-                    "group_size": 28,
+                    "copies_sum": 120,
+                    "decks_with_card": 30,
+                    "group_size": 30,
                     "level": 4,
                     "name_en": "Shining Gundam",
                     "name_zh": "闪光高达",
@@ -45281,11 +45322,11 @@
                   }
                 ],
                 "co_occurrence": {
-                  "decks": 28,
-                  "group_size": 28
+                  "decks": 30,
+                  "group_size": 30
                 },
                 "mode": "declared_core_pair",
-                "reason": "规则核心机体 尊者高达 GD05-033 与 闪光高达 GD05-066 在本组 28/28 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。多蒙·卡修 GD05-097 是驾驶员（28/28 套），不用来补第二张图。"
+                "reason": "规则核心机体 尊者高达 GD05-033 与 闪光高达 GD05-066 在本组 30/30 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。多蒙·卡修 GD05-097 是驾驶员（30/30 套），不用来补第二张图。"
               },
               "rule": {
                 "color": "红白",
@@ -45296,8 +45337,8 @@
                 },
                 "representative_card": "GD05-033"
               },
-              "runner_up": 9,
-              "total": 28,
+              "runner_up": 11,
+              "total": 30,
               "unconfirmed": false
             },
             {
@@ -45498,7 +45539,7 @@
                 }
               ],
               "name": "绿紫·新吉翁",
-              "percent": "12.5",
+              "percent": "12.1",
               "representative": {
                 "alternatives": [
                   {
@@ -45668,7 +45709,7 @@
                 }
               ],
               "name": "蓝绿·ν高达",
-              "percent": "5.5",
+              "percent": "5.3",
               "representative": {
                 "cards": [
                   {
@@ -45793,7 +45834,7 @@
                 }
               ],
               "name": "绿紫·体系待确认",
-              "percent": "4.7",
+              "percent": "4.5",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。Char Aznable ST03-011 是驾驶员（5/6 套），不用来补第二张图。"
@@ -45880,7 +45921,7 @@
                 }
               ],
               "name": "蓝绿·体系待确认",
-              "percent": "4.7",
+              "percent": "4.5",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。Char Aznable ST03-011 是驾驶员（5/6 套），不用来补第二张图。"
@@ -45943,7 +45984,7 @@
                 }
               ],
               "name": "红白·ZZ高达",
-              "percent": "3.1",
+              "percent": "3.0",
               "representative": {
                 "alternatives": [
                   {
@@ -45951,7 +45992,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 16,
                     "decks_with_card": 4,
-                    "detail": "在本体系之外的卡表里出现率 35.2%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 35.3%，视为通用外挂，不作为代表。",
                     "group_size": 4,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -46257,6 +46298,45 @@
               "champion": 1,
               "decks": [
                 {
+                  "area": "中国",
+                  "date": "2026-11-28",
+                  "event_id": "ntcd-01M8GZZ1TCQG56E9BXX71N6553",
+                  "event_type": "NTC",
+                  "player": "ライファイ",
+                  "rank": 2,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8GZZ1TCQG56E9BXX71N6553.html",
+                  "store": "レプトン出汐店",
+                  "strong_event_id": "01M8GZZ1TCQG56E9BXX71N6553"
+                },
+                {
+                  "area": "関西",
+                  "date": "2026-11-29",
+                  "event_id": "ntcd-01M8KS7B5NGNJFEV6Y8RCZSYTR",
+                  "event_type": "NTC",
+                  "player": "たまめぐ",
+                  "rank": 1,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8KS7B5NGNJFEV6Y8RCZSYTR.html",
+                  "store": "カードショップラフテリア",
+                  "strong_event_id": "01M8KS7B5NGNJFEV6Y8RCZSYTR"
+                }
+              ],
+              "name": "红紫·体系待确认",
+              "percent": "1.5",
+              "representative": {
+                "mode": "unconfirmed_none",
+                "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。三日月·奥格斯 ST05-010 是驾驶员（2/2 套），不用来补第二张图。"
+              },
+              "runner_up": 1,
+              "total": 2,
+              "unconfirmed": true
+            },
+            {
+              "ambiguous": false,
+              "champion": 1,
+              "decks": [
+                {
                   "area": "関西",
                   "date": "2026-11-23",
                   "event_id": "ntcd-01M83P97MPT0H2B8G3SPZBY135",
@@ -46282,7 +46362,7 @@
                 }
               ],
               "name": "红蓝·体系待确认",
-              "percent": "1.6",
+              "percent": "1.5",
               "representative": {
                 "mode": "unconfirmed_none",
                 "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。基拉·大和 GD05-081 是驾驶员（2/2 套），不用来补第二张图。"
@@ -46321,7 +46401,7 @@
                 }
               ],
               "name": "绿白·飞翼高达",
-              "percent": "1.6",
+              "percent": "1.5",
               "representative": {
                 "cards": [
                   {
@@ -46468,7 +46548,7 @@
                     "card_type": "UNIT",
                     "copies_sum": 4,
                     "decks_with_card": 1,
-                    "detail": "在本体系之外的卡表里出现率 36.1%，视为通用外挂，不作为代表。",
+                    "detail": "在本体系之外的卡表里出现率 36.2%，视为通用外挂，不作为代表。",
                     "group_size": 1,
                     "name_en": "Silver Bullet",
                     "reason_code": "generic_splash"
@@ -46572,33 +46652,6 @@
               "champion": 0,
               "decks": [
                 {
-                  "area": "中国",
-                  "date": "2026-11-28",
-                  "event_id": "ntcd-01M8GZZ1TCQG56E9BXX71N6553",
-                  "event_type": "NTC",
-                  "player": "ライファイ",
-                  "rank": 2,
-                  "source": "gcg-stats",
-                  "source_url": "https://gcg-stats.com/events/ntcd-01M8GZZ1TCQG56E9BXX71N6553.html",
-                  "store": "レプトン出汐店",
-                  "strong_event_id": "01M8GZZ1TCQG56E9BXX71N6553"
-                }
-              ],
-              "name": "红紫·体系待确认",
-              "percent": "0.8",
-              "representative": {
-                "mode": "unconfirmed_none",
-                "reason": "体系未确认，组内也没有一对稳定、且不属于通用外挂的机体。不按颜色凑图，也不用驾驶员补位。三日月·奥格斯 ST05-010 是驾驶员（1/1 套），不用来补第二张图。"
-              },
-              "runner_up": 1,
-              "total": 1,
-              "unconfirmed": true
-            },
-            {
-              "ambiguous": false,
-              "champion": 0,
-              "decks": [
-                {
                   "area": "東北",
                   "date": "2026-11-28",
                   "event_id": "ntcd-01M8GNNWDNSPVQV1DXK3SEJQDZ",
@@ -46661,21 +46714,264 @@
             }
           ],
           "id": "week:2026-11-23",
-          "included_decks": 128,
+          "included_decks": 132,
           "isolated": [],
           "isolated_decks": 0,
           "kind": "week",
           "note": "",
           "quarantine": [],
           "quarantined_decks": 0,
-          "raw_decks": 128,
-          "raw_events": 64,
+          "raw_decks": 132,
+          "raw_events": 66,
           "region": "日本",
-          "runners_up": 64,
+          "runners_up": 66,
           "start": "2026-11-23",
           "sum_matches_denominator": true,
           "title": "2026-11-23 至 2026-11-29",
-          "unconfirmed_decks": 23
+          "unconfirmed_decks": 24
+        },
+        {
+          "champions": 2,
+          "chart_empty": false,
+          "complete": false,
+          "coverage_note": "全部地区数据最晚到 2026-11-30，这一周还没有过完，不作为默认周。",
+          "denominator": 4,
+          "end": "2026-12-06",
+          "events": 2,
+          "group_total_sum": 4,
+          "groups": [
+            {
+              "ambiguous": false,
+              "champion": 1,
+              "decks": [
+                {
+                  "area": "関西",
+                  "date": "2026-11-30",
+                  "event_id": "ntcd-01M8NQ24K8V6VPMK5J6ZGA6PTD",
+                  "event_type": "NTC",
+                  "player": "ヤマモト",
+                  "rank": 1,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8NQ24K8V6VPMK5J6ZGA6PTD.html",
+                  "store": "CardFox京都河原町",
+                  "strong_event_id": "01M8NQ24K8V6VPMK5J6ZGA6PTD"
+                },
+                {
+                  "area": "関西",
+                  "date": "2026-11-30",
+                  "event_id": "ntcd-01M8NQ24K8V6VPMK5J6ZGA6PTD",
+                  "event_type": "NTC",
+                  "player": "MasaCha",
+                  "rank": 2,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8NQ24K8V6VPMK5J6ZGA6PTD.html",
+                  "store": "CardFox京都河原町",
+                  "strong_event_id": "01M8NQ24K8V6VPMK5J6ZGA6PTD"
+                }
+              ],
+              "name": "红白·机动武斗传",
+              "percent": "50.0",
+              "representative": {
+                "cards": [
+                  {
+                    "card_id": "GD05-033",
+                    "card_type": "UNIT",
+                    "copies_sum": 8,
+                    "decks_with_card": 2,
+                    "group_size": 2,
+                    "level": 7,
+                    "name_en": "Master Gundam",
+                    "name_zh": "尊者高达",
+                    "role": "rule_core"
+                  },
+                  {
+                    "card_id": "GD05-066",
+                    "card_type": "UNIT",
+                    "copies_sum": 8,
+                    "decks_with_card": 2,
+                    "group_size": 2,
+                    "level": 4,
+                    "name_en": "Shining Gundam",
+                    "name_zh": "闪光高达",
+                    "role": "rule_core"
+                  }
+                ],
+                "co_occurrence": {
+                  "decks": 2,
+                  "group_size": 2
+                },
+                "mode": "declared_core_pair",
+                "reason": "规则核心机体 尊者高达 GD05-033 与 闪光高达 GD05-066 在本组 2/2 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。多蒙·卡修 GD05-097 是驾驶员（2/2 套），不用来补第二张图。"
+              },
+              "rule": {
+                "color": "红白",
+                "minimum_cards": {
+                  "GD05-033": 3,
+                  "GD05-066": 3,
+                  "GD05-097": 3
+                },
+                "representative_card": "GD05-033"
+              },
+              "runner_up": 1,
+              "total": 2,
+              "unconfirmed": false
+            },
+            {
+              "ambiguous": false,
+              "champion": 1,
+              "decks": [
+                {
+                  "area": "関東",
+                  "date": "2026-11-30",
+                  "event_id": "ntcd-01M8NKK978NPSTB5536K43QPSW",
+                  "event_type": "NTC",
+                  "player": "まさし",
+                  "rank": 1,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8NKK978NPSTB5536K43QPSW.html",
+                  "store": "アメニティードリーム町田店",
+                  "strong_event_id": "01M8NKK978NPSTB5536K43QPSW"
+                }
+              ],
+              "name": "蓝绿·ν高达",
+              "percent": "25.0",
+              "representative": {
+                "cards": [
+                  {
+                    "card_id": "GD05-017",
+                    "card_type": "UNIT",
+                    "copies_sum": 4,
+                    "decks_with_card": 1,
+                    "group_size": 1,
+                    "level": 7,
+                    "name_en": "Nu Gundam",
+                    "name_zh": "ν高达",
+                    "role": "rule_core"
+                  },
+                  {
+                    "card_id": "GD05-027",
+                    "card_type": "UNIT",
+                    "copies_sum": 4,
+                    "decks_with_card": 1,
+                    "group_size": 1,
+                    "level": 2,
+                    "name_en": "Jegan",
+                    "name_zh": "杰刚",
+                    "role": "rule_core"
+                  }
+                ],
+                "co_occurrence": {
+                  "decks": 1,
+                  "group_size": 1
+                },
+                "mode": "declared_core_pair",
+                "reason": "规则核心机体 ν高达 GD05-017 与 杰刚 GD05-027 在本组 1/1 套卡表里同时出现。平均投入 4.0 张和 4.0 张。这是同一套真实卡表里的两台机体，不是按颜色各挑一张。阿姆罗·雷 GD05-085 是驾驶员（1/1 套），不用来补第二张图。"
+              },
+              "rule": {
+                "color": "蓝绿",
+                "minimum_cards": {
+                  "GD05-017": 3,
+                  "GD05-027": 3,
+                  "GD05-029": 3,
+                  "GD05-085": 3
+                },
+                "representative_card": "GD05-017"
+              },
+              "runner_up": 0,
+              "total": 1,
+              "unconfirmed": false
+            },
+            {
+              "ambiguous": false,
+              "champion": 0,
+              "decks": [
+                {
+                  "area": "関東",
+                  "date": "2026-11-30",
+                  "event_id": "ntcd-01M8NKK978NPSTB5536K43QPSW",
+                  "event_type": "NTC",
+                  "player": "リボット",
+                  "rank": 2,
+                  "source": "gcg-stats",
+                  "source_url": "https://gcg-stats.com/events/ntcd-01M8NKK978NPSTB5536K43QPSW.html",
+                  "store": "アメニティードリーム町田店",
+                  "strong_event_id": "01M8NKK978NPSTB5536K43QPSW"
+                }
+              ],
+              "name": "蓝白·强袭自由",
+              "percent": "25.0",
+              "representative": {
+                "alternatives": [
+                  {
+                    "card_id": "GD04-068",
+                    "card_type": "UNIT",
+                    "copies_sum": 3,
+                    "decks_with_card": 1,
+                    "detail": "在本体系之外的卡表里出现率 25.2%，视为通用外挂，不作为代表。",
+                    "group_size": 1,
+                    "name_en": "Silver Bullet",
+                    "reason_code": "generic_splash"
+                  }
+                ],
+                "cards": [
+                  {
+                    "card_id": "GD05-002",
+                    "card_type": "UNIT",
+                    "copies_sum": 4,
+                    "decks_with_card": 1,
+                    "group_size": 1,
+                    "level": 8,
+                    "name_en": "Strike Freedom Gundam",
+                    "name_zh": "强袭自由高达",
+                    "role": "rule_core"
+                  },
+                  {
+                    "card_id": "GD01-066",
+                    "card_type": "UNIT",
+                    "copies_sum": 4,
+                    "decks_with_card": 1,
+                    "group_size": 1,
+                    "level": 7,
+                    "name_en": "Justice Gundam",
+                    "role": "cooccurring_unit"
+                  }
+                ],
+                "co_occurrence": {
+                  "decks": 1,
+                  "group_size": 1
+                },
+                "mode": "observed_pair",
+                "reason": "规则核心机体是 强袭自由高达 GD05-002（1/1）。Justice Gundam GD01-066 不在最低张数规则里，但在本组 1/1 套与核心同时出现，平均投入 4.0 张，体系外出现率 3.5%。第二张图取这台同场机体，不拿驾驶员或通用外挂补位。基拉·大和 GD05-081 是驾驶员（1/1 套），不用来补第二张图。"
+              },
+              "rule": {
+                "color": "蓝白",
+                "minimum_cards": {
+                  "GD05-002": 3,
+                  "GD05-081": 3
+                },
+                "representative_card": "GD05-002"
+              },
+              "runner_up": 1,
+              "total": 1,
+              "unconfirmed": false
+            }
+          ],
+          "id": "week:2026-11-30",
+          "included_decks": 4,
+          "isolated": [],
+          "isolated_decks": 0,
+          "kind": "week",
+          "note": "",
+          "quarantine": [],
+          "quarantined_decks": 0,
+          "raw_decks": 4,
+          "raw_events": 2,
+          "region": "日本",
+          "runners_up": 2,
+          "start": "2026-11-30",
+          "sum_matches_denominator": true,
+          "title": "2026-11-30 至 2026-12-06",
+          "unconfirmed_decks": 0
         }
       ]
     },

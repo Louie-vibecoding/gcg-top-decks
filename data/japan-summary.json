@@ -7,10 +7,10 @@
   ],
   "excluded_notes": "WCS and other tournaments skipped for JP v1. Only NTC (ニュータイプチャレンジ) and Serial Card Challenge (シリアルカードチャレンジ). Only placements rank 1 and 2. Source series dated before 2026-08-01 are dropped by date filter. Orphan series_ids absent from the catalog (e.g. 6791) are excluded.",
   "card_image_url_template": "https://gcg-stats.com/images/cards/{CARD_ID}.webp",
-  "total_events": 1406,
-  "total_decks": 2819,
+  "total_events": 1428,
+  "total_decks": 2863,
   "by_event_type": {
-    "NTC": 771,
+    "NTC": 793,
     "SERIAL": 635
   },
   "by_month": [
@@ -38,6 +38,12 @@
       "events": 253,
       "NTC": 253,
       "decks": 507
+    },
+    {
+      "month": "2026-12",
+      "events": 22,
+      "NTC": 22,
+      "decks": 44
     }
   ]
 }

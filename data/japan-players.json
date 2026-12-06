@@ -421,5 +421,14 @@
     "evidence": "Batoloco(25) / Nokki / identical decklist",
     "date": "2026-10-10",
     "store_name": "トーナメントセンターバトロコ小田原駅前"
+  },
+  "ntcd-01M955D63T4Q9EMG4XVWN2394P": {
+    "players": 64,
+    "players_source": "x",
+    "players_source_url": "https://x.com/fullcomp_chiba/status/2129478305187598365",
+    "match": "manual",
+    "evidence": "フルコンプ千葉公式 @fullcomp_chiba 宣布本日64名举办「ニュータイプチャレンジ2026 MISSON5」，全胜者为ライウン/ぢーお、青白/青白，与 gcg-stats 同店同日冠亚完全一致",
+    "date": "2026-12-06",
+    "store_name": "フルコンプ千葉店"
   }
 }

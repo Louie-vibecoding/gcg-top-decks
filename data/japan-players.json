@@ -439,5 +439,59 @@
     "evidence": "ドラゴンスター町田店公式 @ds_machida_ 宣布本日43名举办「ニュータイプチャレンジ」，全胜者为msk/はしも、赤白mf/赤白mf，与 gcg-stats 同店同日冠亚完全一致",
     "date": "2026-12-07",
     "store_name": "ドラゴンスター町田店"
+  },
+  "ntcd-01M9ADMPJGNAVWZBTM557CEZZM": {
+    "players": 55,
+    "players_source": "x",
+    "players_source_url": "https://x.com/corgi_r_oomiya/status/2130260623309369671",
+    "match": "manual",
+    "evidence": "コーギーアール大宮駅前店官方 @corgi_r_oomiya 2026-12-08『本日開催 ニュータイプチャレンジ 55名の方にご参加いただきました』優勝『シラユキ』『あさひなた』，与 gcg-stats 同店同日冠亚一致；参赛者帖 48位/55人中 佐证",
+    "date": "2026-12-08",
+    "store_name": "コーギーアール大宮駅前店"
+  },
+  "ntcd-01M9AA5T2GS4Y0KM83E52KN09E": {
+    "players": 43,
+    "players_source": "x",
+    "players_source_url": "https://x.com/laughteria_TCG/status/2129563909216669724",
+    "match": "manual",
+    "evidence": "カードショップラフテリア 神戸本店官方 @laughteria_TCG 2026-12-06『本日開催のニュータイプチャレンジは43名の方にご参加いただきました』全勝者 しんく選手 / アラタ選手，与 gcg-stats 同店同日冠亚一致",
+    "date": "2026-12-06",
+    "store_name": "カードショップラフテリア"
+  },
+  "ntcd-01M9A6R85KM4HRM4P6TG1W8VHC": {
+    "players": 26,
+    "players_source": "x",
+    "players_source_url": "https://x.com/nishigotsutaya/status/2130182942026879018",
+    "match": "manual",
+    "evidence": "TSUTAYA西五反田店官方 @nishigotsutaya 2026-12-08『参加者26名 優勝者とーまるさん』，与 gcg-stats 同店同日冠军一致",
+    "date": "2026-12-08",
+    "store_name": "TSUTAYA西五反田店"
+  },
+  "ntcd-01M955D8MAJY0ETE8C8MV6WCK7": {
+    "players": 28,
+    "players_source": "x",
+    "players_source_url": "https://x.com/KCC2019615/status/2129477391911137575",
+    "match": "manual",
+    "evidence": "トレカショップ KCC（春日部）官方 @KCC2019615 2026-12-06『本日開催 ニュータイプチャレンジ 参加者28名 優勝者 あすかさん』，与 gcg-stats 12/06 トレカショップKCC 冠军 あすか 一致",
+    "date": "2026-12-06",
+    "store_name": "トレカショップKCC"
+  },
+  "ntcd-01M958TT9C48ZFYP6GBPG2TFXT": {
+    "players": 18,
+    "players_source": "x",
+    "players_source_url": "https://x.com/cbenya0040/status/2129493070060060999",
+    "match": "manual",
+    "evidence": "CARDBOX アリオン塩冶店官方 @cbenya0040 2026-12-06『ニュータイプチャレンジ 大会結果 参加者18名 優勝はねこさん』，与 gcg-stats 12/06 CARDBOXアリオン塩冶店 冠军 ねこ 一致",
+    "date": "2026-12-06",
+    "store_name": "CARDBOXアリオン塩冶店"
+  },
+  "ntcd-01M94YHGAHYJPDDYE0TQECTMBC": {
+    "players": 24,
+    "players_source": "x",
+    "players_source_url": "https://x.com/sPOF8h7eww4G0Uc/status/2129427704491680005",
+    "match": "manual",
+    "evidence": "ゲームスペース鶴岡官方 @sPOF8h7eww4G0Uc 2026-12-06『本日のニュータイプチャレンジの結果です！24名様で行いました！優勝 うーたんさん』，与 gcg-stats 12/06 ゲームスペース鶴岡 冠军 うーたん 一致",
+    "date": "2026-12-06",
+    "store_name": "ゲームスペース鶴岡"
   }
 }

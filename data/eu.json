@@ -1,5 +1,189 @@
 [
   {
+    "id": "eu-egman-e8703bdd",
+    "date": "2026-12-06",
+    "month": "2026-12",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "TOURNAMENT",
+    "event_name": "Play!TCG's Ohio Gundam Regionals",
+    "store_or_venue": "Play!TCG's Ohio Gundam Regionals",
+    "store_name": "Play!TCG's Ohio Gundam Regionals",
+    "area": "US",
+    "source": "egman",
+    "source_url": "https://deckbuilder.egmanevents.com/gundam/tournaments",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "ABF",
+        "player": "ABF",
+        "deck_name": "White/Blue GD05-002",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 1
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-120",
+            "count": 1
+          }
+        ],
+        "colors": [
+          "Blue",
+          "White"
+        ],
+        "deck_type_key": "Blue+White",
+        "deck_type": "蓝白"
+      },
+      {
+        "rank": 2,
+        "player_name": "Taidana",
+        "player": "Taidana",
+        "deck_name": "Green/Blue GD05-017",
+        "cards": [
+          {
+            "card_id": "GD05-085",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-125",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-019",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-027",
+            "count": 4
+          },
+          {
+            "card_id": "ST02-016",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-105",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-029",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-086",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-030",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-025",
+            "count": 2
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-008",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-018",
+            "count": 1
+          }
+        ],
+        "colors": [
+          "Blue",
+          "Green"
+        ],
+        "deck_type_key": "Blue+Green",
+        "deck_type": "蓝绿"
+      }
+    ],
+    "player_count": 381,
+    "players": 381,
+    "players_source": "egman",
+    "players_source_url": "https://deckbuilder.egmanevents.com/gundam/tournaments"
+  },
+  {
     "id": "eu-egman-a987e349",
     "date": "2026-11-07",
     "month": "2026-11",

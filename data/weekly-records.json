@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1506,
-      "placements": 3019,
+      "events": 1508,
+      "placements": 3023,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1506,
-        "placements": 3019,
+        "events": 1508,
+        "placements": 3023,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -38,7 +38,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "22abd775a8dfe7043b9ed518bd1b742f974681b7f9846cfceca20b792ad2ea11",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "59d623ef2b8328733dbffd76adf723813722272b6b2ef1ec21add617f60a382c",
+      "data/japan-events.json": "d289b634c3d271516aa090da24d11ea8978222d66cc7613022f4796a6fb409bb",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -164,7 +164,7 @@
       }
     },
     "日本": {
-      "max_date": "2026-12-09",
+      "max_date": "2026-12-10",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -42594,6 +42594,62 @@
           "status": "included",
           "store": "カードラボ浜松店",
           "strong_event_id": "01M9CWKK8MP43P9BH0QREJ56GS",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·体系待确认",
+          "date": "2026-12-10",
+          "event_id": "ntcd-01M9FEZV0G8BNRQ1WSG5NADDCW",
+          "event_type": "NTC",
+          "player": "しみず",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9FEZV0G8BNRQ1WSG5NADDCW.html",
+          "status": "included",
+          "store": "ドラゴンスター秋葉原駅前店",
+          "strong_event_id": "01M9FEZV0G8BNRQ1WSG5NADDCW",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝紫·体系待确认",
+          "date": "2026-12-10",
+          "event_id": "ntcd-01M9FEZV0G8BNRQ1WSG5NADDCW",
+          "event_type": "NTC",
+          "player": "さんまいどー",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9FEZV0G8BNRQ1WSG5NADDCW.html",
+          "status": "included",
+          "store": "ドラゴンスター秋葉原駅前店",
+          "strong_event_id": "01M9FEZV0G8BNRQ1WSG5NADDCW",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-10",
+          "event_id": "ntcd-01M9FJDWY9KN6QR98W48N4YF53",
+          "event_type": "NTC",
+          "player": "ふうげつ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9FJDWY9KN6QR98W48N4YF53.html",
+          "status": "included",
+          "store": "トレカチャンピオン江南店",
+          "strong_event_id": "01M9FJDWY9KN6QR98W48N4YF53",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝绿·ν高达",
+          "date": "2026-12-10",
+          "event_id": "ntcd-01M9FJDWY9KN6QR98W48N4YF53",
+          "event_type": "NTC",
+          "player": "Moth（もす）",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9FJDWY9KN6QR98W48N4YF53.html",
+          "status": "included",
+          "store": "トレカチャンピオン江南店",
+          "strong_event_id": "01M9FJDWY9KN6QR98W48N4YF53",
           "unconfirmed": false
         }
       ],

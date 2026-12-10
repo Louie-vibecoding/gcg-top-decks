@@ -493,5 +493,23 @@
     "evidence": "ゲームスペース鶴岡官方 @sPOF8h7eww4G0Uc 2026-12-06『本日のニュータイプチャレンジの結果です！24名様で行いました！優勝 うーたんさん』，与 gcg-stats 12/06 ゲームスペース鶴岡 冠军 うーたん 一致",
     "date": "2026-12-06",
     "store_name": "ゲームスペース鶴岡"
+  },
+  "ntcd-01M9FEZV0G8BNRQ1WSG5NADDCW": {
+    "players": 24,
+    "players_source": "x",
+    "players_source_url": "https://x.com/ds_akiba_ekimae/status/2130931018584461539",
+    "match": "manual",
+    "evidence": "ドラゴンスター秋葉原駅前店官方 @ds_akiba_ekimae 2026-12-10『NTチャレンジ 2026 M5 本日は24名の方にご参加いただきました』優勝「しみず」さん，与 gcg-stats 12/10 同店冠军 しみず 一致",
+    "date": "2026-12-10",
+    "store_name": "ドラゴンスター秋葉原駅前店"
+  },
+  "ntcd-01M9FJDWY9KN6QR98W48N4YF53": {
+    "players": 24,
+    "players_source": "x",
+    "players_source_url": "https://x.com/CardKonan/status/2130942115710406878",
+    "match": "manual",
+    "evidence": "トレカチャンピオン江南店官方 @CardKonan 2026-12-10『ニュータイプチャレンジ2026 MISSION5（12月開催）24名の方に参加していただきました 優勝者は「ふうげつ」様』，与 gcg-stats 12/10 同店冠军 ふうげつ 一致",
+    "date": "2026-12-10",
+    "store_name": "トレカチャンピオン江南店"
   }
 }

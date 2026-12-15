@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1570,
-      "placements": 3147,
+      "events": 1571,
+      "placements": 3149,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1570,
-        "placements": 3147,
+        "events": 1571,
+        "placements": 3149,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -38,7 +38,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "ce0e3ee9043122b3e5b351e232429f6c2ee9f0c6f92118b21157008d67c8348f",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "4f61ad5c2f9c5df9accec7aa59b36a0ecb5c5d63a3384eefa9d70b72ebaf2fae",
+      "data/japan-events.json": "6503d629f30c310de883f750e64ce5b8a63d44579a1aca4f02e92d3c44d5569c",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -164,7 +164,7 @@
       }
     },
     "日本": {
-      "max_date": "2026-12-14",
+      "max_date": "2026-12-15",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -44386,6 +44386,34 @@
           "status": "included",
           "store": "チェルモサード",
           "strong_event_id": "01M9T2VTHNR2MJY9ZEVGCFRF9H",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-15",
+          "event_id": "ntcd-01M9WEE3EYXS68XRNB2WFXCZH9",
+          "event_type": "NTC",
+          "player": "アポロクラン",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9WEE3EYXS68XRNB2WFXCZH9.html",
+          "status": "included",
+          "store": "BOOKOFF イオン橋本店",
+          "strong_event_id": "01M9WEE3EYXS68XRNB2WFXCZH9",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-12-15",
+          "event_id": "ntcd-01M9WEE3EYXS68XRNB2WFXCZH9",
+          "event_type": "NTC",
+          "player": "zuzu.",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9WEE3EYXS68XRNB2WFXCZH9.html",
+          "status": "included",
+          "store": "BOOKOFF イオン橋本店",
+          "strong_event_id": "01M9WEE3EYXS68XRNB2WFXCZH9",
           "unconfirmed": true
         }
       ],

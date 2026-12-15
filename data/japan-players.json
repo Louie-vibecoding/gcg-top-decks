@@ -520,5 +520,59 @@
     "evidence": "トレジャーコレクション山口店官方 @torekoreyamagu 2026-12-10『【⚔️ガンダムガードゲーム-ニュータイプチャレンジMISSION4-⚔️】🔥大会結果🔥 ■開催日時:12/10 19:05 ■参加者:19名 ■優勝者:れむお さん ■デッキ名:緑紫ジオン デッキ』（标题写 MISSION4，但日期 12/10、冠军 れむお、绿紫与 gcg-stats 12/10 同店 NTC 一致）",
     "date": "2026-12-10",
     "store_name": "トレジャーコレクション山口店"
+  },
+  "ntcd-01M9MGBABWZ97AZ2GDJSHQJD44": {
+    "players": 54,
+    "players_source": "x",
+    "players_source_url": "https://x.com/namba_clabo/status/2131656584686391743",
+    "match": "manual",
+    "evidence": "カードラボなんば店公式 @namba_clabo：ニュータイプチャレンジ参加者：54名，優勝こーてい/おーろら 青白，与 gcg-stats 同店同日冠亚一致（店名こーてぃ表記差）",
+    "date": "2026-12-12",
+    "store_name": "カードラボなんば店"
+  },
+  "ntcd-01M9SVZY18KTYXFDPGYYTMY0MF": {
+    "players": 26,
+    "players_source": "x",
+    "players_source_url": "https://x.com/ryuunoshippo_5/status/2132382533564424451",
+    "match": "manual",
+    "evidence": "竜のしっぽ布施店 @ryuunoshippo_5：NTC 参加者26名，優勝 JIN-RX，与 gcg-stats 同店同日一致",
+    "date": "2026-12-14",
+    "store_name": "トレカショップ竜のしっぽ 布施店"
+  },
+  "ntcd-01M9SAVMM7NRTF8KS6XP0RKWB8": {
+    "players": 23,
+    "players_source": "x",
+    "players_source_url": "https://x.com/sanyodoTCG_skbs/status/2132002418015850820",
+    "match": "manual",
+    "evidence": "三洋堂トレカ館新開橋 @sanyodoTCG_skbs：NTC 参加者23名，優勝 karasu，与 gcg-stats 一致",
+    "date": "2026-12-13",
+    "store_name": "三洋堂書店新開橋店"
+  },
+  "ntcd-01M9PVWG1TXWWPT6793SKFXSQV": {
+    "players": 23,
+    "players_source": "x",
+    "players_source_url": "https://x.com/BA_onahamaTA/status/2131977757718671826",
+    "match": "manual",
+    "evidence": "トレカエース小名浜 @BA_onahamaTA：NTC 参加者23名，優勝 御当主 青白，与 gcg-stats 一致",
+    "date": "2026-12-13",
+    "store_name": "ブックエース小名浜住吉店"
+  },
+  "ntcd-01M9MCXQEJ513T0GS9WE8WCBWF": {
+    "players": 17,
+    "players_source": "x",
+    "players_source_url": "https://x.com/saisaikokubu/status/2131618562662101161",
+    "match": "manual",
+    "evidence": "彩々国分店 @saisaikokubu：NTC 参加者17名，優勝 金珉宰 绿紫，与 gcg-stats 一致",
+    "date": "2026-12-12",
+    "store_name": "カードショップ彩々 国分店"
+  },
+  "ntcd-01M9M9F4YZ6GAXYXEABSGCD4V0": {
+    "players": 20,
+    "players_source": "x",
+    "players_source_url": "https://x.com/TSUTAYAtamana/status/2131602225483145689",
+    "match": "manual",
+    "evidence": "TSUTAYA玉名店 @TSUTAYAtamana：NTC 参加者20名，優勝 こあん，与 gcg-stats 一致",
+    "date": "2026-12-12",
+    "store_name": "TSUTAYA  玉名店"
   }
 }

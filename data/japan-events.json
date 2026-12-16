@@ -253681,7 +253681,10 @@
     ],
     "store_name": "BOOKOFF SUPER BAZAAR 西友大森店",
     "area": "関東",
-    "series_id": "8267"
+    "series_id": "8267",
+    "players": 24,
+    "players_source": "x",
+    "players_source_url": "https://x.com/bo_oomori_tcg/status/2132387566594953604"
   },
   {
     "id": "ntcd-01M9SN5KBEQRYJ7RXD9HC2TTZX",

@@ -17,7 +17,7 @@
       "source": "https://github.com/yzRobo/gcg-api/blob/main/data/cards.json",
       "upstream": "Public snapshot of the official English Gundam Card Game card database via gcgapi. Types are used only to tell units from pilots, commands, bases and resources."
     },
-    "data_git_commit": "e00610c1f59101d636c1eafd1b808e2f82e8f1b9",
+    "data_git_commit": "fa7d45e282e365784b05f9c73e01587d24197322",
     "default_region": "日本",
     "duplicate_drops": [],
     "excluded_team_events": [
@@ -38,14 +38,9 @@
         "region": "日本"
       }
     ],
-    "generated_at": "2026-12-15T19:54:35+08:00",
-    "generated_at_label": "2026-12-15 19:54 北京时间",
+    "generated_at": "2026-12-16T19:57:24+08:00",
+    "generated_at_label": "2026-12-16 19:57 北京时间",
     "generation_log": [
-      {
-        "fingerprint": "277b337b90d14159cc4c31829d3468261230ed605cbf8eb09fe7bebfb0acd00e",
-        "generated_at": "2026-11-10T20:56:20+08:00",
-        "japan_default_view": "week:2026-11-02"
-      },
       {
         "fingerprint": "bd7cf56a5a6159b3f3696f91b9c243de677ccd2a48c1c83c7ceba2cb482f7e8e",
         "generated_at": "2026-11-13T11:54:50+08:00",
@@ -190,6 +185,11 @@
         "fingerprint": "aed52865ac06c454009f4540a42fb424284e650c20d183bfc92e78176c2f88a3",
         "generated_at": "2026-12-15T11:24:52+08:00",
         "japan_default_view": "week:2026-12-07"
+      },
+      {
+        "fingerprint": "477e791bd9fb50a0793d36f563c3e2f7950143243d40fe6c45a78901a772b253",
+        "generated_at": "2026-12-15T19:54:35+08:00",
+        "japan_default_view": "week:2026-12-07"
       }
     ],
     "generator": "scripts/build_weekly_stats.py",
@@ -238,7 +238,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "ce0e3ee9043122b3e5b351e232429f6c2ee9f0c6f92118b21157008d67c8348f",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "6503d629f30c310de883f750e64ce5b8a63d44579a1aca4f02e92d3c44d5569c",
+      "data/japan-events.json": "9c17c87527ce5b45004ffa735933817d9c796a1638b77c0a403a9557739e20aa",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",

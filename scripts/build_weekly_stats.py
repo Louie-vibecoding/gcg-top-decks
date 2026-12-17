@@ -8,6 +8,8 @@ Repeat runs do not append decks. --check exits nonzero when data/weekly-top.json
 or data/weekly-records.json does not match the current event files, rules,
 catalog, or quarantine list. Generated timestamps are ignored by --check so a
 clean tree stays clean.
+
+Touching this file re-triggers the Rebuild weekly stats workflow.
 """
 
 from __future__ import annotations

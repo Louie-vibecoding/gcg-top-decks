@@ -374,7 +374,8 @@ class WeeklyStatsTest(unittest.TestCase):
         expected = {
             "蓝绿·ν高达": ("declared_core_pair", ["GD05-017", "GD05-029"]),
             "红白·机动武斗传": ("declared_core_pair", ["GD05-033", "GD05-066"]),
-            "红白·ZZ高达": ("observed_pair", ["GD06-033", "GD06-064"]),
+            # GD06-064（双头龙高达）在 ZZ 体系外的出现率随 12 月数据升到 8% 以上，按通用外挂排除，第二张改为同场的 ST13-006（风灵高达）。
+            "红白·ZZ高达": ("observed_pair", ["GD06-033", "ST13-006"]),
             "绿紫·新吉翁": ("observed_pair", ["ST13-001", "GD05-049"]),
             "绿白·飞翼高达": ("declared_core_pair", ["ST02-001", "GD05-067"]),
             "红蓝·强袭自由": ("declared_core_pair", ["GD05-002", "GD06-041"]),

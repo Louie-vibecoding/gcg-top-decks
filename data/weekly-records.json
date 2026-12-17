@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1571,
-      "placements": 3149,
+      "events": 1575,
+      "placements": 3157,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1571,
-        "placements": 3149,
+        "events": 1575,
+        "placements": 3157,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -38,7 +38,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "ce0e3ee9043122b3e5b351e232429f6c2ee9f0c6f92118b21157008d67c8348f",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "9c17c87527ce5b45004ffa735933817d9c796a1638b77c0a403a9557739e20aa",
+      "data/japan-events.json": "82dc00e7a899c4a91ce689944f8e72a51f8751420155584f4764c9ba6028dff6",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -164,7 +164,7 @@
       }
     },
     "日本": {
-      "max_date": "2026-12-15",
+      "max_date": "2026-12-17",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -44415,6 +44415,118 @@
           "store": "BOOKOFF イオン橋本店",
           "strong_event_id": "01M9WEE3EYXS68XRNB2WFXCZH9",
           "unconfirmed": true
+        },
+        {
+          "archetype": "蓝绿·ν高达",
+          "date": "2026-12-16",
+          "event_id": "ntcd-01M9ZB4E6BATMFWCJSA6F9E0RM",
+          "event_type": "NTC",
+          "player": "ゼッビス",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9ZB4E6BATMFWCJSA6F9E0RM.html",
+          "status": "included",
+          "store": "ホビーステーション名古屋大須本店",
+          "strong_event_id": "01M9ZB4E6BATMFWCJSA6F9E0RM",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-16",
+          "event_id": "ntcd-01M9ZB4E6BATMFWCJSA6F9E0RM",
+          "event_type": "NTC",
+          "player": "クロミ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01M9ZB4E6BATMFWCJSA6F9E0RM.html",
+          "status": "included",
+          "store": "ホビーステーション名古屋大須本店",
+          "strong_event_id": "01M9ZB4E6BATMFWCJSA6F9E0RM",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1CAGVW4B55WZ0DZASPAV4R",
+          "event_type": "NTC",
+          "player": "ラウ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1CAGVW4B55WZ0DZASPAV4R.html",
+          "status": "included",
+          "store": "S CARD OASIS 鳳店",
+          "strong_event_id": "01MA1CAGVW4B55WZ0DZASPAV4R",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1CAGVW4B55WZ0DZASPAV4R",
+          "event_type": "NTC",
+          "player": "なまもの",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1CAGVW4B55WZ0DZASPAV4R.html",
+          "status": "included",
+          "store": "S CARD OASIS 鳳店",
+          "strong_event_id": "01MA1CAGVW4B55WZ0DZASPAV4R",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1FSAK99NQGANJSKHZ6WYZQ",
+          "event_type": "NTC",
+          "player": "ゆうた",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1FSAK99NQGANJSKHZ6WYZQ.html",
+          "status": "included",
+          "store": "ジラフル広島店",
+          "strong_event_id": "01MA1FSAK99NQGANJSKHZ6WYZQ",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1FSAK99NQGANJSKHZ6WYZQ",
+          "event_type": "NTC",
+          "player": "りぜ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1FSAK99NQGANJSKHZ6WYZQ.html",
+          "status": "included",
+          "store": "ジラフル広島店",
+          "strong_event_id": "01MA1FSAK99NQGANJSKHZ6WYZQ",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1K7XJ1VYBQ91EJW4CXVS6A",
+          "event_type": "NTC",
+          "player": "ネコカミ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1K7XJ1VYBQ91EJW4CXVS6A.html",
+          "status": "included",
+          "store": "カードラボオタロード本店",
+          "strong_event_id": "01MA1K7XJ1VYBQ91EJW4CXVS6A",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1K7XJ1VYBQ91EJW4CXVS6A",
+          "event_type": "NTC",
+          "player": "アサシン",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1K7XJ1VYBQ91EJW4CXVS6A.html",
+          "status": "included",
+          "store": "カードラボオタロード本店",
+          "strong_event_id": "01MA1K7XJ1VYBQ91EJW4CXVS6A",
+          "unconfirmed": false
         }
       ],
       "representatives": {

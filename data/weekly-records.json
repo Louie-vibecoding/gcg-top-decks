@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1575,
-      "placements": 3157,
+      "events": 1580,
+      "placements": 3167,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1575,
-        "placements": 3157,
+        "events": 1580,
+        "placements": 3167,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -38,7 +38,7 @@
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
       "data/eu.json": "ce0e3ee9043122b3e5b351e232429f6c2ee9f0c6f92118b21157008d67c8348f",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "82dc00e7a899c4a91ce689944f8e72a51f8751420155584f4764c9ba6028dff6",
+      "data/japan-events.json": "7dd226b1513ccc015c06603c0b554b7c394c112bfce55637fa8e10947e2c1dd7",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -164,7 +164,7 @@
       }
     },
     "日本": {
-      "max_date": "2026-12-17",
+      "max_date": "2026-12-18",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -44527,6 +44527,146 @@
           "store": "カードラボオタロード本店",
           "strong_event_id": "01MA1K7XJ1VYBQ91EJW4CXVS6A",
           "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1XG9QQQFP23S6JJDH6E5DC",
+          "event_type": "NTC",
+          "player": "Nukesaku",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1XG9QQQFP23S6JJDH6E5DC.html",
+          "status": "included",
+          "store": "ビデオインアメリカ京都西七条店",
+          "strong_event_id": "01MA1XG9QQQFP23S6JJDH6E5DC",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-17",
+          "event_id": "ntcd-01MA1XG9QQQFP23S6JJDH6E5DC",
+          "event_type": "NTC",
+          "player": "ふじしょー",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA1XG9QQQFP23S6JJDH6E5DC.html",
+          "status": "included",
+          "store": "ビデオインアメリカ京都西七条店",
+          "strong_event_id": "01MA1XG9QQQFP23S6JJDH6E5DC",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA426FQ5YZ6ZRGWSH4MAH1KD",
+          "event_type": "NTC",
+          "player": "よるか",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA426FQ5YZ6ZRGWSH4MAH1KD.html",
+          "status": "included",
+          "store": "ドラゴンスター神戸三宮",
+          "strong_event_id": "01MA426FQ5YZ6ZRGWSH4MAH1KD",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA426FQ5YZ6ZRGWSH4MAH1KD",
+          "event_type": "NTC",
+          "player": "カワノ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA426FQ5YZ6ZRGWSH4MAH1KD.html",
+          "status": "included",
+          "store": "ドラゴンスター神戸三宮",
+          "strong_event_id": "01MA426FQ5YZ6ZRGWSH4MAH1KD",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝绿·ν高达",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA45MFE5N1Q8E2F0Y4AEV4C0",
+          "event_type": "NTC",
+          "player": "ミストさん",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA45MFE5N1Q8E2F0Y4AEV4C0.html",
+          "status": "included",
+          "store": "プレイズ京都駅前店",
+          "strong_event_id": "01MA45MFE5N1Q8E2F0Y4AEV4C0",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA45MFE5N1Q8E2F0Y4AEV4C0",
+          "event_type": "NTC",
+          "player": "たもつ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA45MFE5N1Q8E2F0Y4AEV4C0.html",
+          "status": "included",
+          "store": "プレイズ京都駅前店",
+          "strong_event_id": "01MA45MFE5N1Q8E2F0Y4AEV4C0",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA492N5T9VJFT3V4PNE4RGQ9",
+          "event_type": "NTC",
+          "player": "マーハ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA492N5T9VJFT3V4PNE4RGQ9.html",
+          "status": "included",
+          "store": "カードボックス京都店",
+          "strong_event_id": "01MA492N5T9VJFT3V4PNE4RGQ9",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA492N5T9VJFT3V4PNE4RGQ9",
+          "event_type": "NTC",
+          "player": "ぽんぽん",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA492N5T9VJFT3V4PNE4RGQ9.html",
+          "status": "included",
+          "store": "カードボックス京都店",
+          "strong_event_id": "01MA492N5T9VJFT3V4PNE4RGQ9",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA4931BZ589V386Y66A5HWHQ",
+          "event_type": "NTC",
+          "player": "マイフリ専業",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA4931BZ589V386Y66A5HWHQ.html",
+          "status": "included",
+          "store": "TSUTAYA大安寺店",
+          "strong_event_id": "01MA4931BZ589V386Y66A5HWHQ",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "白紫·体系待确认",
+          "date": "2026-12-18",
+          "event_id": "ntcd-01MA4931BZ589V386Y66A5HWHQ",
+          "event_type": "NTC",
+          "player": "ぎの",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MA4931BZ589V386Y66A5HWHQ.html",
+          "status": "included",
+          "store": "TSUTAYA大安寺店",
+          "strong_event_id": "01MA4931BZ589V386Y66A5HWHQ",
+          "unconfirmed": true
         }
       ],
       "representatives": {

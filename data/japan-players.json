@@ -745,5 +745,59 @@
     "evidence": "ドラゴンスター神戸三宮店 @ds_kbsannomiya 12/18：「【#ニュータイプチャレンジ】ご参加頂いた44名の皆様ありがとうございます 今回の全勝者は よるかさま デッキ:MF カワノさま デッキ:青白ストフリ」与 gcg-stats 同店同日冠军 よるか（红白）、亚军 カワノ（蓝白）一致",
     "date": "2026-12-18",
     "store_name": "ドラゴンスター神戸三宮"
+  },
+  "ntcd-01MA4T68ZR87VPZ34NB04D0JCR": {
+    "players": 23,
+    "players_source": "x",
+    "players_source_url": "https://x.com/kagamigaharaVAC/status/2133938763139268771",
+    "match": "manual",
+    "evidence": "トレカチャンピオン各務原店 @kagamigaharaVAC 12/18 23:53（UTC+8）：「本日18:00より開催の ガンダムカードゲーム ニュータイプチャレンジ 23名の方にご参加いただきました 今回の優勝者は 【どぅーち】様 使用デッキ『赤白MF』」与 gcg-stats 同店同日冠军 どぅーち（红白）一致",
+    "date": "2026-12-18",
+    "store_name": "トレカチャンピオン各務原店"
+  },
+  "ntcd-01MA6H59N4YV16HSTYJRQ3ZYHF": {
+    "players": 17,
+    "players_source": "x",
+    "players_source_url": "https://x.com/Cardmaster_DC/status/2134176035734495402",
+    "match": "manual",
+    "evidence": "Cardmaster D.C. @Cardmaster_DC 12/19：「12/19(土) ガンダムカードゲーム ニュータイプチャレンジ 優勝 ほりーほりー 様 使用デッキ 赤白MF … 本日の参加者は17名でした」与 gcg-stats 同店同日冠军 ほりーほりー（红白）一致",
+    "date": "2026-12-19",
+    "store_name": "Cardmaster D.C."
+  },
+  "ntcd-01MA6MKDRJ46YTA08JKWKJVH0Y": {
+    "players": 19,
+    "players_source": "x",
+    "players_source_url": "https://x.com/ryuunoshippo_2/status/2134183198024409415",
+    "match": "manual",
+    "evidence": "トレカショップ竜のしっぽ 大阪梅田店 @ryuunoshippo_2 12/19：「12/19 ニュータイプチャレンジ 2026 MISSON5 … 本日は19名様での開催でした 優勝者 なまケモノ さん」与 gcg-stats 同店同日冠军 なまケモノ（红白）一致",
+    "date": "2026-12-19",
+    "store_name": "トレカショップ竜のしっぽ 大阪梅田店"
+  },
+  "ntcd-01MA6R1H1YJPN5GBNXP837TBJW": {
+    "players": 31,
+    "players_source": "x",
+    "players_source_url": "https://x.com/Cardbox_Tsuruga/status/2134195804994973871",
+    "match": "manual",
+    "evidence": "SuperKaBoS敦賀店@CARDBOX @Cardbox_Tsuruga（简介：2025年6月より書籍側SuperKaBoS敦賀店へ引越）12/19：「ガンダム ニュータイプチャレンジ終了しました。31名の方にご参加いただき 優勝は、無免ライダー様です。」；店铺与日期一致（冠军在 gcg-stats 记为 ねこおじさん，可能为不同称呼）",
+    "date": "2026-12-19",
+    "store_name": "スーパーカボス敦賀店"
+  },
+  "ntcd-01MA6R0TR2HEDP1ZQTKXX61D4W": {
+    "players": 25,
+    "players_source": "x",
+    "players_source_url": "https://x.com/TTChiratsuka/status/2134204320308736035",
+    "match": "manual",
+    "evidence": "TSUTAYA Trading Card 平塚店 @TTChiratsuka 12/19：「12/19(土) ガンダムカードゲーム ニュータイプチャレンジ 【優勝】アキ様 【デッキ】ストフリ 【参加人数】25名」与 gcg-stats 同店同日冠军 アキ.（蓝白）一致",
+    "date": "2026-12-19",
+    "store_name": "TSUTAYA Trading Card 平塚店"
+  },
+  "ntcd-01MA6R0JGMWV8ANSY7GPBW2NRB": {
+    "players": 26,
+    "players_source": "x",
+    "players_source_url": "https://x.com/TSUTAYA_tamiya/status/2134205390896415197",
+    "match": "manual",
+    "evidence": "TSUTAYA田宮店 @TSUTAYA_tamiya 12/19：「ガンダムカードゲーム ニュータイプチャレンジ 優勝は【ケン坊】様でした！ 本日は26名様での対戦でした」（正文首行写 2026/12/20(土)，但附图优胜卡写明 12月19日（土）ニュータイプチャレンジ ケン坊 青白テンポ TSUTAYA田宮店）与 gcg-stats 同店同日冠军 ケン坊（蓝白）一致",
+    "date": "2026-12-19",
+    "store_name": "TSUTAYA田宮店"
   }
 }

@@ -188,6 +188,104 @@
     "players_source_url": "https://www.shufflephase.com/tournaments/gundam-card-game-wcs-26-27-sydney-regional"
   },
   {
+    "id": "eu-tcgtd-2026-12-12-lgs",
+    "date": "2026-12-12",
+    "month": "2026-12",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Draz",
+        "player": "Draz",
+        "deck_name": "GW Unicorn",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "ST14-007",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-066",
+            "count": 3
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 3
+          },
+          {
+            "card_id": "ST14-006",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-001",
+            "count": 1
+          },
+          {
+            "card_id": "ST14-012",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-097",
+            "count": 2
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-012",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-130",
+            "count": 2
+          }
+        ],
+        "deck_type": "绿白",
+        "deck_type_key": "Green+White",
+        "colors": [
+          "Green",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
     "id": "eu-egman-e8703bdd",
     "date": "2026-12-06",
     "month": "2026-12",
@@ -372,6 +470,1780 @@
     "players_source_url": "https://deckbuilder.egmanevents.com/gundam/tournaments"
   },
   {
+    "id": "eu-tcgtd-2026-12-05-geek-retreat-harrogate",
+    "date": "2026-12-05",
+    "month": "2026-12",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Geek Retreat Harrogate",
+    "store_or_venue": "Geek Retreat Harrogate",
+    "store_name": "Geek Retreat Harrogate",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Sabbath91",
+        "player": "Sabbath91",
+        "deck_name": "BW SF-Blockers",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 1
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "ST01-015",
+            "count": 3
+          }
+        ],
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      }
+    ],
+    "players": 27,
+    "player_count": 27,
+    "players_source": "tcgtopdecks",
+    "players_source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/"
+  },
+  {
+    "id": "eu-tcgtd-2026-11-29-lgs",
+    "date": "2026-11-29",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "AU",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Nick",
+        "player": "Nick",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-068",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-128",
+            "count": 2
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-28-mana-market",
+    "date": "2026-11-28",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Mana Market",
+    "store_or_venue": "Mana Market",
+    "store_name": "Mana Market",
+    "area": "AU",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Ernie",
+        "player": "Ernie",
+        "deck_name": "PR Marida",
+        "cards": [
+          {
+            "card_id": "ST11-009",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-059",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-050",
+            "count": 4
+          },
+          {
+            "card_id": "ST11-007",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-059",
+            "count": 4
+          },
+          {
+            "card_id": "ST12-009",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-044",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-051",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-052",
+            "count": 2
+          },
+          {
+            "card_id": "ST12-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-049",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-093",
+            "count": 1
+          },
+          {
+            "card_id": "GD02-094",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-096",
+            "count": 3
+          },
+          {
+            "card_id": "ST12-012",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-110",
+            "count": 3
+          },
+          {
+            "card_id": "ST12-013",
+            "count": 1
+          },
+          {
+            "card_id": "ST08-014",
+            "count": 3
+          }
+        ],
+        "deck_type": "红紫",
+        "deck_type_key": "Red+Purple",
+        "colors": [
+          "Red",
+          "Purple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-25-phantasma-games",
+    "date": "2026-11-25",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Phantasma Games",
+    "store_or_venue": "Phantasma Games",
+    "store_name": "Phantasma Games",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "NobleTCG",
+        "player": "NobleTCG",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-036",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-23-hobby-central",
+    "date": "2026-11-23",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Hobby Central",
+    "store_or_venue": "Hobby Central",
+    "store_name": "Hobby Central",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "MimicHatEmporer",
+        "player": "MimicHatEmporer",
+        "deck_name": "BW SF-Blockers",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-005",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 2
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-097",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 3
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 2
+          }
+        ],
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-22-plenty-of-games",
+    "date": "2026-11-22",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Plenty of Games",
+    "store_or_venue": "Plenty of Games",
+    "store_name": "Plenty of Games",
+    "area": "AU",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Lime",
+        "player": "Lime",
+        "deck_name": "BG LondoBell",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-027",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-030",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-029",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-019",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-025",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-017",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-085",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-086",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-105",
+            "count": 1
+          },
+          {
+            "card_id": "ST02-016",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-125",
+            "count": 1
+          }
+        ],
+        "deck_type": "蓝绿",
+        "deck_type_key": "Blue+Green",
+        "colors": [
+          "Blue",
+          "Green"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-20-vault-14-doncaster",
+    "date": "2026-11-20",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Vault 14 Doncaster",
+    "store_or_venue": "Vault 14 Doncaster",
+    "store_name": "Vault 14 Doncaster",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Mighty Guard",
+        "player": "Mighty Guard",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "GD02-126",
+            "count": 3
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-20-many-realms-arena",
+    "date": "2026-11-20",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Many Realms Arena",
+    "store_or_venue": "Many Realms Arena",
+    "store_name": "Many Realms Arena",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "NobleTCG",
+        "player": "NobleTCG",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-036",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-20-tronix-repair-n-games",
+    "date": "2026-11-20",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Tronix Repair n Games",
+    "store_or_venue": "Tronix Repair n Games",
+    "store_name": "Tronix Repair n Games",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Clinical Suppresion",
+        "player": "Clinical Suppresion",
+        "deck_name": "BW Alphacid",
+        "cards": [
+          {
+            "card_id": "GD01-086",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-008",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-006",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-003",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-003",
+            "count": 3
+          },
+          {
+            "card_id": "GD03-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-001",
+            "count": 2
+          },
+          {
+            "card_id": "ST14-011",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-081",
+            "count": 3
+          },
+          {
+            "card_id": "GD03-084",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 3
+          },
+          {
+            "card_id": "GD03-123",
+            "count": 1
+          }
+        ],
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-19-allthingsvideogames",
+    "date": "2026-11-19",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ AllThingsVideoGames",
+    "store_or_venue": "AllThingsVideoGames",
+    "store_name": "AllThingsVideoGames",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Zeniatus",
+        "player": "Zeniatus",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-036",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "ST12-013",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 2
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-17-nekopon",
+    "date": "2026-11-17",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ NekopoN",
+    "store_or_venue": "NekopoN",
+    "store_name": "NekopoN",
+    "area": "IT",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Ambush",
+        "player": "Ambush",
+        "deck_name": "RG Academy",
+        "cards": [
+          {
+            "card_id": "ST13-009",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-025",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-024",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-018",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-012",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-085",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-013",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-109",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-108",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-109",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-126",
+            "count": 4
+          }
+        ],
+        "deck_type": "红绿",
+        "deck_type_key": "Red+Green",
+        "colors": [
+          "Red",
+          "Green"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-15-p9",
+    "date": "2026-11-15",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ P9",
+    "store_or_venue": "P9",
+    "store_name": "P9",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "JonSharpling",
+        "player": "JonSharpling",
+        "deck_name": "RW ZZ-Blockers",
+        "cards": [
+          {
+            "card_id": "GD05-079",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-071",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "ST13-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-099",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-100",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-012",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 3
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-14-geek-retreat-harrogate",
+    "date": "2026-11-14",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Geek Retreat Harrogate",
+    "store_or_venue": "Geek Retreat Harrogate",
+    "store_name": "Geek Retreat Harrogate",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Mighty Guard",
+        "player": "Mighty Guard",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 3
+          },
+          {
+            "card_id": "GD02-126",
+            "count": 3
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-14-lgs-us",
+    "date": "2026-11-14",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "SlimewayTCG",
+        "player": "SlimewayTCG",
+        "deck_name": "RW ZZ-Blockers",
+        "cards": [
+          {
+            "card_id": "GD02-079",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-065",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-066",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-033",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 2
+          },
+          {
+            "card_id": "ST13-012",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-097",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 2
+          },
+          {
+            "card_id": "ST03-013",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 2
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-14-lgs-eu",
+    "date": "2026-11-14",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "EU",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Carret",
+        "player": "Carret",
+        "deck_name": "PG Qubeley-Sazabi",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-054",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-053",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-049",
+            "count": 3
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-114",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 4
+          }
+        ],
+        "deck_type": "绿紫",
+        "deck_type_key": "Green+Purple",
+        "colors": [
+          "Green",
+          "Purple"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-14-ronin-games-belconnen",
+    "date": "2026-11-14",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Ronin Games Belconnen",
+    "store_or_venue": "Ronin Games Belconnen",
+    "store_name": "Ronin Games Belconnen",
+    "area": "AU",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "w4kz1412",
+        "player": "w4kz1412",
+        "deck_name": "BR Orb",
+        "cards": [
+          {
+            "card_id": "GD05-015",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-047",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-016",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-016",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-004",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-092",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-110",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-123",
+            "count": 3
+          }
+        ],
+        "deck_type": "红蓝",
+        "deck_type_key": "Red+Blue",
+        "colors": [
+          "Red",
+          "Blue"
+        ]
+      }
+    ],
+    "players": 20,
+    "player_count": 20,
+    "players_source": "tcgtopdecks",
+    "players_source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/"
+  },
+  {
+    "id": "eu-tcgtd-2026-11-13-black2thepast",
+    "date": "2026-11-13",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Black2ThePast",
+    "store_or_venue": "Black2ThePast",
+    "store_name": "Black2ThePast",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "I Beat Anorexia",
+        "player": "I Beat Anorexia",
+        "deck_name": "BW Titans",
+        "cards": [
+          {
+            "card_id": "GD01-086",
+            "count": 3
+          },
+          {
+            "card_id": "GD02-079",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-005",
+            "count": 2
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-011",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-084",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 2
+          },
+          {
+            "card_id": "GD04-117",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 2
+          },
+          {
+            "card_id": "ST14-016",
+            "count": 2
+          }
+        ],
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-12-the-games-den",
+    "date": "2026-11-12",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ The Games Den",
+    "store_or_venue": "The Games Den",
+    "store_name": "The Games Den",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "ideon",
+        "player": "ideon",
+        "deck_name": "BG Zeon",
+        "cards": [
+          {
+            "card_id": "ST03-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-008",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-035",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-026",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-017",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-011",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-085",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "ST03-016",
+            "count": 4
+          }
+        ],
+        "deck_type": "蓝绿",
+        "deck_type_key": "Blue+Green",
+        "colors": [
+          "Blue",
+          "Green"
+        ]
+      }
+    ],
+    "players": 20,
+    "player_count": 20,
+    "players_source": "tcgtopdecks",
+    "players_source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/"
+  },
+  {
+    "id": "eu-tcgtd-2026-11-09-lgs",
+    "date": "2026-11-09",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "MonkeyVanguard",
+        "player": "MonkeyVanguard",
+        "deck_name": "RG Neo Zeong",
+        "cards": [
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-038",
+            "count": 3
+          },
+          {
+            "card_id": "ST14-009",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-046",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-044",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 2
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-033",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-010",
+            "count": 2
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-013",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-126",
+            "count": 4
+          }
+        ],
+        "deck_type": "红绿",
+        "deck_type_key": "Red+Green",
+        "colors": [
+          "Red",
+          "Green"
+        ]
+      }
+    ]
+  },
+  {
     "id": "eu-egman-a987e349",
     "date": "2026-11-07",
     "month": "2026-11",
@@ -538,6 +2410,546 @@
     "players": 208,
     "players_source": "egman",
     "players_source_url": "https://deckbuilder.egmanevents.com/gundam/tournaments"
+  },
+  {
+    "id": "eu-tcgtd-2026-11-07-hobbylords-newmarket",
+    "date": "2026-11-07",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Hobbylords Newmarket",
+    "store_or_venue": "Hobbylords Newmarket",
+    "store_name": "Hobbylords Newmarket",
+    "area": "NZ",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "00Serenity",
+        "player": "00Serenity",
+        "deck_name": "BR Orb",
+        "cards": [
+          {
+            "card_id": "GD04-016",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-018",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-016",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-005",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-128",
+            "count": 3
+          },
+          {
+            "card_id": "ST01-015",
+            "count": 1
+          }
+        ],
+        "deck_type": "红蓝",
+        "deck_type_key": "Red+Blue",
+        "colors": [
+          "Red",
+          "Blue"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-07-lgs-flounder",
+    "date": "2026-11-07",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "Flounder",
+        "player": "Flounder",
+        "deck_name": "BW SF-Blockers",
+        "cards": [
+          {
+            "card_id": "GD04-077",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-005",
+            "count": 2
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-065",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "ST04-012",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 4
+          }
+        ],
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-07-lgs-yuzupazu",
+    "date": "2026-11-07",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "yuzupazu",
+        "player": "yuzupazu",
+        "deck_name": "RG Neo Zeong",
+        "cards": [
+          {
+            "card_id": "ST03-006",
+            "count": 4
+          },
+          {
+            "card_id": "ST14-009",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-040",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-007",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-044",
+            "count": 4
+          },
+          {
+            "card_id": "ST13-001",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-033",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-093",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-010",
+            "count": 3
+          },
+          {
+            "card_id": "ST13-011",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "ST03-013",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-126",
+            "count": 4
+          }
+        ],
+        "deck_type": "红绿",
+        "deck_type_key": "Red+Green",
+        "colors": [
+          "Red",
+          "Green"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-03-prestige-wargaming",
+    "date": "2026-11-03",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ Prestige Wargaming",
+    "store_or_venue": "Prestige Wargaming",
+    "store_name": "Prestige Wargaming",
+    "area": "UK",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "TomB",
+        "player": "TomB",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-126",
+            "count": 3
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-03-lgs",
+    "date": "2026-11-03",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "FacadeVidya",
+        "player": "FacadeVidya",
+        "deck_name": "RW MF",
+        "cards": [
+          {
+            "card_id": "GD05-069",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-072",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 2
+          },
+          {
+            "card_id": "GD03-035",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-033",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-097",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-089",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-121",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-110",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-120",
+            "count": 2
+          },
+          {
+            "card_id": "GD02-126",
+            "count": 3
+          }
+        ],
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
+    "id": "eu-tcgtd-2026-11-02-lgs",
+    "date": "2026-11-02",
+    "month": "2026-11",
+    "region": "欧美",
+    "region_tag": "欧美",
+    "event_type": "NTC",
+    "event_name": "Newtype Challenge @ LGS",
+    "store_or_venue": "LGS",
+    "store_name": "LGS",
+    "area": "US",
+    "source": "tcgtopdecks",
+    "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "AlanLube",
+        "player": "AlanLube",
+        "deck_name": "BR Orb",
+        "cards": [
+          {
+            "card_id": "GD05-015",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-047",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-016",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-016",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-004",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-092",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-110",
+            "count": 3
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 3
+          }
+        ],
+        "deck_type": "红蓝",
+        "deck_type_key": "Red+Blue",
+        "colors": [
+          "Red",
+          "Blue"
+        ]
+      }
+    ]
   },
   {
     "id": "eu-egman-08ee6950",

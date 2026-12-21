@@ -14,8 +14,8 @@
         "region": "中国"
       },
       "data/eu.json": {
-        "events": 52,
-        "placements": 70,
+        "events": 78,
+        "placements": 96,
         "region": "欧美"
       },
       "data/japan-cs.json": {
@@ -36,7 +36,7 @@
     },
     "source_fingerprints": {
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
-      "data/eu.json": "ce0e3ee9043122b3e5b351e232429f6c2ee9f0c6f92118b21157008d67c8348f",
+      "data/eu.json": "e93f084c406ecbc0532cfd77fdfa55959965fd263fd5c74a60b8d0ba52d2ec4b",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
       "data/japan-events.json": "c8007b0ddb2e623885e3c0428e70badd7dc9eb4c74c6fcd388e0db81141c0198",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
@@ -46814,6 +46814,48 @@
           "unconfirmed": false
         },
         {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-11-02",
+          "event_id": "eu-tcgtd-2026-11-02-lgs",
+          "event_type": "NTC",
+          "player": "AlanLube",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-02-lgs",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-03",
+          "event_id": "eu-tcgtd-2026-11-03-lgs",
+          "event_type": "NTC",
+          "player": "FacadeVidya",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-03-lgs",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-03",
+          "event_id": "eu-tcgtd-2026-11-03-prestige-wargaming",
+          "event_type": "NTC",
+          "player": "TomB",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Prestige Wargaming",
+          "strong_event_id": "eu-tcgtd-2026-11-03-prestige-wargaming",
+          "unconfirmed": false
+        },
+        {
           "archetype": "蓝绿·ν高达",
           "date": "2026-11-07",
           "event_id": "eu-egman-a987e349",
@@ -46839,6 +46881,314 @@
           "status": "included",
           "store": "noHeroes CardCon Gundam Regionals",
           "strong_event_id": "eu-egman-a987e349",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-11-07",
+          "event_id": "eu-tcgtd-2026-11-07-hobbylords-newmarket",
+          "event_type": "NTC",
+          "player": "00Serenity",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Hobbylords Newmarket",
+          "strong_event_id": "eu-tcgtd-2026-11-07-hobbylords-newmarket",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-11-07",
+          "event_id": "eu-tcgtd-2026-11-07-lgs-flounder",
+          "event_type": "NTC",
+          "player": "Flounder",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-07-lgs-flounder",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红绿·体系待确认",
+          "date": "2026-11-07",
+          "event_id": "eu-tcgtd-2026-11-07-lgs-yuzupazu",
+          "event_type": "NTC",
+          "player": "yuzupazu",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-07-lgs-yuzupazu",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红绿·体系待确认",
+          "date": "2026-11-09",
+          "event_id": "eu-tcgtd-2026-11-09-lgs",
+          "event_type": "NTC",
+          "player": "MonkeyVanguard",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-09-lgs",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝绿·体系待确认",
+          "date": "2026-11-12",
+          "event_id": "eu-tcgtd-2026-11-12-the-games-den",
+          "event_type": "NTC",
+          "player": "ideon",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "The Games Den",
+          "strong_event_id": "eu-tcgtd-2026-11-12-the-games-den",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝白·体系待确认",
+          "date": "2026-11-13",
+          "event_id": "eu-tcgtd-2026-11-13-black2thepast",
+          "event_type": "NTC",
+          "player": "I Beat Anorexia",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Black2ThePast",
+          "strong_event_id": "eu-tcgtd-2026-11-13-black2thepast",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-14",
+          "event_id": "eu-tcgtd-2026-11-14-geek-retreat-harrogate",
+          "event_type": "NTC",
+          "player": "Mighty Guard",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Geek Retreat Harrogate",
+          "strong_event_id": "eu-tcgtd-2026-11-14-geek-retreat-harrogate",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-11-14",
+          "event_id": "eu-tcgtd-2026-11-14-lgs-eu",
+          "event_type": "NTC",
+          "player": "Carret",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-14-lgs-eu",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·ZZ高达",
+          "date": "2026-11-14",
+          "event_id": "eu-tcgtd-2026-11-14-lgs-us",
+          "event_type": "NTC",
+          "player": "SlimewayTCG",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-14-lgs-us",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-11-14",
+          "event_id": "eu-tcgtd-2026-11-14-ronin-games-belconnen",
+          "event_type": "NTC",
+          "player": "w4kz1412",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Ronin Games Belconnen",
+          "strong_event_id": "eu-tcgtd-2026-11-14-ronin-games-belconnen",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·ZZ高达",
+          "date": "2026-11-15",
+          "event_id": "eu-tcgtd-2026-11-15-p9",
+          "event_type": "NTC",
+          "player": "JonSharpling",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "P9",
+          "strong_event_id": "eu-tcgtd-2026-11-15-p9",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红绿·体系待确认",
+          "date": "2026-11-17",
+          "event_id": "eu-tcgtd-2026-11-17-nekopon",
+          "event_type": "NTC",
+          "player": "Ambush",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "NekopoN",
+          "strong_event_id": "eu-tcgtd-2026-11-17-nekopon",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-19",
+          "event_id": "eu-tcgtd-2026-11-19-allthingsvideogames",
+          "event_type": "NTC",
+          "player": "Zeniatus",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "AllThingsVideoGames",
+          "strong_event_id": "eu-tcgtd-2026-11-19-allthingsvideogames",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-20",
+          "event_id": "eu-tcgtd-2026-11-20-many-realms-arena",
+          "event_type": "NTC",
+          "player": "NobleTCG",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Many Realms Arena",
+          "strong_event_id": "eu-tcgtd-2026-11-20-many-realms-arena",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·GQuuuuuuX",
+          "date": "2026-11-20",
+          "event_id": "eu-tcgtd-2026-11-20-tronix-repair-n-games",
+          "event_type": "NTC",
+          "player": "Clinical Suppresion",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Tronix Repair n Games",
+          "strong_event_id": "eu-tcgtd-2026-11-20-tronix-repair-n-games",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-20",
+          "event_id": "eu-tcgtd-2026-11-20-vault-14-doncaster",
+          "event_type": "NTC",
+          "player": "Mighty Guard",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Vault 14 Doncaster",
+          "strong_event_id": "eu-tcgtd-2026-11-20-vault-14-doncaster",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝绿·ν高达",
+          "date": "2026-11-22",
+          "event_id": "eu-tcgtd-2026-11-22-plenty-of-games",
+          "event_type": "NTC",
+          "player": "Lime",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Plenty of Games",
+          "strong_event_id": "eu-tcgtd-2026-11-22-plenty-of-games",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-11-23",
+          "event_id": "eu-tcgtd-2026-11-23-hobby-central",
+          "event_type": "NTC",
+          "player": "MimicHatEmporer",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Hobby Central",
+          "strong_event_id": "eu-tcgtd-2026-11-23-hobby-central",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-25",
+          "event_id": "eu-tcgtd-2026-11-25-phantasma-games",
+          "event_type": "NTC",
+          "player": "NobleTCG",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Phantasma Games",
+          "strong_event_id": "eu-tcgtd-2026-11-25-phantasma-games",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "红紫·体系待确认",
+          "date": "2026-11-28",
+          "event_id": "eu-tcgtd-2026-11-28-mana-market",
+          "event_type": "NTC",
+          "player": "Ernie",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Mana Market",
+          "strong_event_id": "eu-tcgtd-2026-11-28-mana-market",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红白·机动武斗传",
+          "date": "2026-11-29",
+          "event_id": "eu-tcgtd-2026-11-29-lgs",
+          "event_type": "NTC",
+          "player": "Nick",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-11-29-lgs",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-05",
+          "event_id": "eu-tcgtd-2026-12-05-geek-retreat-harrogate",
+          "event_type": "NTC",
+          "player": "Sabbath91",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Geek Retreat Harrogate",
+          "strong_event_id": "eu-tcgtd-2026-12-05-geek-retreat-harrogate",
           "unconfirmed": false
         },
         {
@@ -46896,11 +47246,33 @@
           "store": "【December】WORLD CHAMPIONSHIPS 26-27 REGIONALS SEASON 2 [OCE] TAK Games presents the Sydney Gundam Regionals",
           "strong_event_id": "eu-egman-e7197732",
           "unconfirmed": true
+        },
+        {
+          "archetype": "绿白·体系待确认",
+          "date": "2026-12-12",
+          "event_id": "eu-tcgtd-2026-12-12-lgs",
+          "event_type": "NTC",
+          "player": "Draz",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "LGS",
+          "strong_event_id": "eu-tcgtd-2026-12-12-lgs",
+          "unconfirmed": true
         }
       ],
       "representatives": {
         "白紫·体系待确认": {
           "cards": []
+        },
+        "红白·ZZ高达": {
+          "cards": [
+            {
+              "card_id": "GD06-033",
+              "name_zh": "ZZ高达"
+            }
+          ]
         },
         "红白·体系待确认": {
           "cards": []
@@ -46920,7 +47292,13 @@
         "红紫·体系待确认": {
           "cards": []
         },
+        "红绿·体系待确认": {
+          "cards": []
+        },
         "红蓝·体系待确认": {
+          "cards": []
+        },
+        "绿白·体系待确认": {
           "cards": []
         },
         "绿紫·体系待确认": {
@@ -46932,6 +47310,22 @@
             {
               "card_id": "ST03-006",
               "name_zh": ""
+            }
+          ]
+        },
+        "绿紫·新吉翁": {
+          "cards": [
+            {
+              "card_id": "ST13-001",
+              "name_zh": "丘贝雷"
+            }
+          ]
+        },
+        "蓝白·GQuuuuuuX": {
+          "cards": [
+            {
+              "card_id": "GD06-003",
+              "name_zh": "GQuuuuuuX（欧米茄展开）"
             }
           ]
         },

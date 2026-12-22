@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1616,
-      "placements": 3239,
+      "events": 1617,
+      "placements": 3241,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -14,8 +14,8 @@
         "region": "中国"
       },
       "data/eu.json": {
-        "events": 78,
-        "placements": 96,
+        "events": 79,
+        "placements": 97,
         "region": "欧美"
       },
       "data/japan-cs.json": {
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1616,
-        "placements": 3239,
+        "events": 1617,
+        "placements": 3241,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -36,9 +36,9 @@
     },
     "source_fingerprints": {
       "data/china.json": "11ed0fb4f7f7ce3afc9081a8633f06bc6f3121c22c8c61c7f4d316f20731d221",
-      "data/eu.json": "e93f084c406ecbc0532cfd77fdfa55959965fd263fd5c74a60b8d0ba52d2ec4b",
+      "data/eu.json": "8881611b24fc2f21976659c06715a26b416904dc3fcd3abaeef5dc1308fe42a9",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "c8007b0ddb2e623885e3c0428e70badd7dc9eb4c74c6fcd388e0db81141c0198",
+      "data/japan-events.json": "5f482f9020aa52b003136ddce014e98b340d5bd9b4d6a5c2233341901cda70cb",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -45675,6 +45675,34 @@
           "store": "ホビーステーション仙台駅前店",
           "strong_event_id": "01MABSCCCPFDM7G37SCHQ2E4AX",
           "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-21",
+          "event_id": "ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ",
+          "event_type": "NTC",
+          "player": "マツシタ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ.html",
+          "status": "included",
+          "store": "カードショップ＠ほ～む。熊本店",
+          "strong_event_id": "01MACHDNANBVXJ5QBNZ21MCGHJ",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝紫·体系待确认",
+          "date": "2026-12-21",
+          "event_id": "ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ",
+          "event_type": "NTC",
+          "player": "ジータ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ.html",
+          "status": "included",
+          "store": "カードショップ＠ほ～む。熊本店",
+          "strong_event_id": "01MACHDNANBVXJ5QBNZ21MCGHJ",
+          "unconfirmed": true
         }
       ],
       "representatives": {
@@ -45914,7 +45942,7 @@
       }
     },
     "欧美": {
-      "max_date": "2026-12-12",
+      "max_date": "2026-12-20",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -47259,6 +47287,20 @@
           "status": "included",
           "store": "LGS",
           "strong_event_id": "eu-tcgtd-2026-12-12-lgs",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "红蓝·体系待确认",
+          "date": "2026-12-20",
+          "event_id": "eu-tcgtd-2026-12-20-wakefield-regionals",
+          "event_type": "TOURNAMENT",
+          "player": "JthT",
+          "rank": 1,
+          "region": "欧美",
+          "source_url": "https://tcgtopdecks-hq.com/gundam-cg-decks-gd-06/",
+          "status": "included",
+          "store": "Wakefield Regionals",
+          "strong_event_id": "eu-tcgtd-2026-12-20-wakefield-regionals",
           "unconfirmed": true
         }
       ],

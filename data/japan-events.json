@@ -262688,6 +262688,165 @@
     "series_id": "8267"
   },
   {
+    "id": "ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ",
+    "date": "2026-12-21",
+    "month": "2026-12",
+    "region_tag": "日本",
+    "event_type": "NTC",
+    "series_name": "ニュータイプチャレンジ 2026 MISSION5（12月開催）",
+    "source": "gcg-stats",
+    "source_url": "https://gcg-stats.com/events/ntcd-01MACHDNANBVXJ5QBNZ21MCGHJ.html",
+    "placements": [
+      {
+        "rank": 1,
+        "cards": [
+          {
+            "card_id": "GD01-073",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD02-129",
+            "count": 3
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 3
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-013",
+            "count": 1
+          }
+        ],
+        "player_name": "マツシタ",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      },
+      {
+        "rank": 2,
+        "cards": [
+          {
+            "card_id": "GD01-100",
+            "count": 1
+          },
+          {
+            "card_id": "GD02-055",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-114",
+            "count": 2
+          },
+          {
+            "card_id": "GD05-129",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-003",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-006",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-017",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-051",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-062",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-063",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-081",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-001",
+            "count": 4
+          },
+          {
+            "card_id": "ST01-010",
+            "count": 4
+          }
+        ],
+        "player_name": "ジータ",
+        "deck_type": "蓝紫",
+        "deck_type_key": "Blue+Purple",
+        "colors": [
+          "Blue",
+          "Purple"
+        ]
+      }
+    ],
+    "store_name": "カードショップ＠ほ～む。熊本店",
+    "area": "九州",
+    "series_id": "8267"
+  },
+  {
     "id": "ntcd-01MABSCCCPFDM7G37SCHQ2E4AX",
     "date": "2026-12-21",
     "month": "2026-12",

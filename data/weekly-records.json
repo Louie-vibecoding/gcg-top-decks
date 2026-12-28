@@ -43,7 +43,7 @@
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
       "scripts/data/card_names_zh.json": "1bb4b377df6bc59c40a1dd4431c46c43ba9a569931c23adec35c9a2833f1a6ec",
-      "scripts/data/rank_quarantine.json": "3a45ca717b8155a6a5a1dfb786d953ff707d8b84bd484d38ad95be0e19185253",
+      "scripts/data/rank_quarantine.json": "5fa51051abcc2a2ace98b56f33f167bd8340f72c511c056dd6ed64bfd06fdb3b",
       "scripts/data/special_windows.json": "a412e639c4cccb5df0371a1ff6799ac765a59f656708cf5b4109e0289009167f",
       "scripts/data/unit_families.json": "78e546d632463c79ef8bae7b4332163a699af95b7e5b0aa4e552f4dcaa29365f"
     }
@@ -45755,14 +45755,18 @@
           "date": "2026-12-22",
           "event_id": "ntcd-01MAESG08Z3BVMRVSQCG4G01TC",
           "event_type": "NTC",
+          "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAESG08Z3BVMRVSQCG4G01TC.html",
           "player": "カワノ",
+          "quarantine_reason": "gcg-stats 公开页将站点亚军カワノ标为優勝，且同场出现两名優勝、两名準優勝。门店原帖写明本日優勝为カワノ与SHUN。不改判为冠军，也不计入亚军分母。",
           "rank": 2,
           "region": "日本",
+          "secondary_url": "https://x.com/fullaheadosaka/status/2135335137189793937",
           "source_url": "https://gcg-stats.com/events/ntcd-01MAESG08Z3BVMRVSQCG4G01TC.html",
-          "status": "included",
+          "status": "quarantined",
           "store": "フルアヘッド大阪日本橋店",
           "strong_event_id": "01MAESG08Z3BVMRVSQCG4G01TC",
-          "unconfirmed": true
+          "unconfirmed": true,
+          "verification": "门店原帖写明カワノ与SHUN均为優勝"
         },
         {
           "archetype": "蓝白·强袭自由",
@@ -45811,14 +45815,18 @@
           "date": "2026-12-23",
           "event_id": "ntcd-01MAH1KB849RZKT1H125YK0ZMP",
           "event_type": "NTC",
+          "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAH1KB849RZKT1H125YK0ZMP.html",
           "player": "ファミチキ",
+          "quarantine_reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。门店原帖只公布冠军きのこ。未把ファミチキ独立核验为亚军，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。",
           "rank": 2,
           "region": "日本",
+          "secondary_url": "https://x.com/BOOKOFF453/status/2135645847534846051",
           "source_url": "https://gcg-stats.com/events/ntcd-01MAH1KB849RZKT1H125YK0ZMP.html",
-          "status": "included",
+          "status": "quarantined",
           "store": "BOOKOFF SUPER BAZAAR イトーヨーカドー八王子店",
           "strong_event_id": "01MAH1KB849RZKT1H125YK0ZMP",
-          "unconfirmed": true
+          "unconfirmed": true,
+          "verification": "公开页名次标签冲突；门店原帖只公布冠军きのこ，未把ファミチキ核验为亚军"
         },
         {
           "archetype": "蓝绿·ν高达",
@@ -46287,14 +46295,17 @@
           "date": "2026-12-26",
           "event_id": "ntcd-01MARW8325G5V3PE0Q39M8JMX4",
           "event_type": "NTC",
+          "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MARW8325G5V3PE0Q39M8JMX4.html",
           "player": "jay",
+          "quarantine_reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。",
           "rank": 2,
           "region": "日本",
           "source_url": "https://gcg-stats.com/events/ntcd-01MARW8325G5V3PE0Q39M8JMX4.html",
-          "status": "included",
+          "status": "quarantined",
           "store": "カードボックス 野々市店",
           "strong_event_id": "01MARW8325G5V3PE0Q39M8JMX4",
-          "unconfirmed": false
+          "unconfirmed": false,
+          "verification": "公开页名次标签冲突，尚未独立核验"
         },
         {
           "archetype": "蓝绿·ν高达",
@@ -46343,14 +46354,17 @@
           "date": "2026-12-26",
           "event_id": "ntcd-01MAS32SD1G4TVJBDM401R7501",
           "event_type": "NTC",
+          "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAS32SD1G4TVJBDM401R7501.html",
           "player": "ヨンゴー",
+          "quarantine_reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。",
           "rank": 2,
           "region": "日本",
           "source_url": "https://gcg-stats.com/events/ntcd-01MAS32SD1G4TVJBDM401R7501.html",
-          "status": "included",
+          "status": "quarantined",
           "store": "TSUTAYA BOOK STORE ビバモール寝屋川店",
           "strong_event_id": "01MAS32SD1G4TVJBDM401R7501",
-          "unconfirmed": true
+          "unconfirmed": true,
+          "verification": "公开页名次标签冲突，尚未独立核验"
         },
         {
           "archetype": "红白·机动武斗传",

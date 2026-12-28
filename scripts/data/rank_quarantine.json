@@ -250,6 +250,50 @@
       "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01M7CYDSAGZ4SW49YSSA9MKWQR.html",
       "verification": "公开页名次标签冲突，尚未独立核验",
       "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
+    },
+    {
+      "strong_event_id": "01MAESG08Z3BVMRVSQCG4G01TC",
+      "player": "カワノ",
+      "stored_rank": 2,
+      "date": "2026-12-22",
+      "store": "フルアヘッド大阪日本橋店",
+      "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAESG08Z3BVMRVSQCG4G01TC.html",
+      "secondary_url": "https://x.com/fullaheadosaka/status/2135335137189793937",
+      "secondary_author": "フルアヘッド大阪日本橋店",
+      "verification": "门店原帖写明カワノ与SHUN均为優勝",
+      "reason": "gcg-stats 公开页将站点亚军カワノ标为優勝，且同场出现两名優勝、两名準優勝。门店原帖写明本日優勝为カワノ与SHUN。不改判为冠军，也不计入亚军分母。"
+    },
+    {
+      "strong_event_id": "01MAH1KB849RZKT1H125YK0ZMP",
+      "player": "ファミチキ",
+      "stored_rank": 2,
+      "date": "2026-12-23",
+      "store": "BOOKOFF SUPER BAZAAR イトーヨーカドー八王子店",
+      "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAH1KB849RZKT1H125YK0ZMP.html",
+      "secondary_url": "https://x.com/BOOKOFF453/status/2135645847534846051",
+      "secondary_author": "【トレカ】ブックオフ イトーヨーカドー八王子店",
+      "verification": "公开页名次标签冲突；门店原帖只公布冠军きのこ，未把ファミチキ核验为亚军",
+      "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。门店原帖只公布冠军きのこ。未把ファミチキ独立核验为亚军，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
+    },
+    {
+      "strong_event_id": "01MAS32SD1G4TVJBDM401R7501",
+      "player": "ヨンゴー",
+      "stored_rank": 2,
+      "date": "2026-12-26",
+      "store": "TSUTAYA BOOK STORE ビバモール寝屋川店",
+      "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MAS32SD1G4TVJBDM401R7501.html",
+      "verification": "公开页名次标签冲突，尚未独立核验",
+      "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
+    },
+    {
+      "strong_event_id": "01MARW8325G5V3PE0Q39M8JMX4",
+      "player": "jay",
+      "stored_rank": 2,
+      "date": "2026-12-26",
+      "store": "カードボックス 野々市店",
+      "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MARW8325G5V3PE0Q39M8JMX4.html",
+      "verification": "公开页名次标签冲突，尚未独立核验",
+      "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
     }
   ]
 }

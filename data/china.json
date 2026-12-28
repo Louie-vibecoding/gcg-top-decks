@@ -1,5 +1,51 @@
 [
   {
+    "id": "cn-2026-12-mainland-final",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "region_tag": "中国",
+    "event_type": "TOURNAMENT",
+    "event_name": "冠军锦标赛 26-27 中国内地决赛",
+    "series_name": "冠军锦标赛 26-27 中国内地决赛",
+    "store_name": "上海",
+    "area": "上海",
+    "source": "weibo",
+    "source_url": "https://www.sina.cn/news/detail/5380859655881068.html",
+    "players": 40,
+    "players_source": "official",
+    "players_source_url": "https://www.sina.cn/news/detail/5380705727022125.html",
+    "placements": [
+      {
+        "rank": 1,
+        "player_name": "F91",
+        "deck_name": "红白卡组",
+        "cards": [],
+        "deck_photo": "data/china/cn_final_champ.jpg",
+        "photo_note": "牌表为实物图，OCR 待补",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      },
+      {
+        "rank": 2,
+        "player_name": "阿梓",
+        "deck_name": "红白卡组",
+        "cards": [],
+        "deck_photo": "data/china/cn_final_runner.jpg",
+        "photo_note": "牌表为实物图，OCR 待补",
+        "deck_type": "红白",
+        "deck_type_key": "Red+White",
+        "colors": [
+          "Red",
+          "White"
+        ]
+      }
+    ]
+  },
+  {
     "id": "cn-2026-11-hangzhou-regional-qual",
     "date": "2026-11-14",
     "month": "2026-11",

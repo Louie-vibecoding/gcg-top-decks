@@ -266636,6 +266636,177 @@
     "series_id": "8267"
   },
   {
+    "id": "ntcd-01MAVNGWBQ6890S8MN6NTFB92Z",
+    "date": "2026-12-27",
+    "month": "2026-12",
+    "region_tag": "日本",
+    "event_type": "NTC",
+    "series_name": "ニュータイプチャレンジ 2026 MISSION5（12月開催）",
+    "source": "gcg-stats",
+    "source_url": "https://gcg-stats.com/events/ntcd-01MAVNGWBQ6890S8MN6NTFB92Z.html",
+    "placements": [
+      {
+        "rank": 1,
+        "cards": [
+          {
+            "card_id": "GD01-018",
+            "count": 2
+          },
+          {
+            "card_id": "GD01-066",
+            "count": 4
+          },
+          {
+            "card_id": "GD01-100",
+            "count": 1
+          },
+          {
+            "card_id": "GD01-118",
+            "count": 4
+          },
+          {
+            "card_id": "GD04-068",
+            "count": 1
+          },
+          {
+            "card_id": "GD04-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD05-002",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-010",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-081",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-100",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-002",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-064",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-077",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-082",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-130",
+            "count": 3
+          },
+          {
+            "card_id": "ST01-014",
+            "count": 1
+          },
+          {
+            "card_id": "ST04-001",
+            "count": 4
+          },
+          {
+            "card_id": "ST04-010",
+            "count": 3
+          }
+        ],
+        "player_name": "まなざしの種",
+        "deck_type": "蓝白",
+        "deck_type_key": "Blue+White",
+        "colors": [
+          "Blue",
+          "White"
+        ]
+      },
+      {
+        "rank": 2,
+        "cards": [
+          {
+            "card_id": "GD02-054",
+            "count": 4
+          },
+          {
+            "card_id": "GD03-056",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-050",
+            "count": 4
+          },
+          {
+            "card_id": "GD05-059",
+            "count": 1
+          },
+          {
+            "card_id": "GD05-111",
+            "count": 1
+          },
+          {
+            "card_id": "GD06-034",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-036",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-043",
+            "count": 2
+          },
+          {
+            "card_id": "GD06-048",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-090",
+            "count": 4
+          },
+          {
+            "card_id": "GD06-110",
+            "count": 3
+          },
+          {
+            "card_id": "GD06-126",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-004",
+            "count": 4
+          },
+          {
+            "card_id": "ST05-010",
+            "count": 4
+          },
+          {
+            "card_id": "ST11-009",
+            "count": 4
+          }
+        ],
+        "player_name": "みど",
+        "deck_type": "红紫",
+        "deck_type_key": "Red+Purple",
+        "colors": [
+          "Red",
+          "Purple"
+        ]
+      }
+    ],
+    "store_name": "BOOKOFF チャチャタウン小倉店",
+    "area": "九州",
+    "series_id": "8267"
+  },
+  {
     "id": "ntcd-01MAVB68Y6X89AGBG5EBR6N6GT",
     "date": "2026-12-27",
     "month": "2026-12",

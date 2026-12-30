@@ -2,8 +2,8 @@
   "meta": {
     "generator": "scripts/build_weekly_stats.py",
     "japan_events_file": {
-      "events": 1655,
-      "placements": 3317,
+      "events": 1658,
+      "placements": 3323,
       "region": "日本"
     },
     "min_date": "2026-08-01",
@@ -24,8 +24,8 @@
         "region": "日本"
       },
       "data/japan-events.json": {
-        "events": 1655,
-        "placements": 3317,
+        "events": 1658,
+        "placements": 3323,
         "region": "日本"
       },
       "data/japan-official.json": {
@@ -35,10 +35,10 @@
       }
     },
     "source_fingerprints": {
-      "data/china.json": "24852d6a680be1cf2d0e55e42f452e266336720943480fa826272d7ffb460ecf",
+      "data/china.json": "d62c9ac31afd02c6552560eaab289418f6f9b77715318ebc67db8f099ec6a6aa",
       "data/eu.json": "8881611b24fc2f21976659c06715a26b416904dc3fcd3abaeef5dc1308fe42a9",
       "data/japan-cs.json": "04bcb86b0f0f7503c73355e00c7b5f476510b3cacffb84c935d47545ccb592c4",
-      "data/japan-events.json": "570929dc2bd9ea3cd4aeb36e6424e5c152593661c9c21c48810b5b7f8385f389",
+      "data/japan-events.json": "5a80f0456f321019a08aa3cc032d80503fed329bba897088c46f6e805c7d70e3",
       "data/japan-official.json": "2d053d93e182aa9a7be503c393b2c8b83ed303ed22ea6b9e6130e8a5a40a5fae",
       "scripts/data/archetype_rules.json": "6c1e9bfa36604674c993cc3f08542adca358329d8ca25b5b4daf4b70b9ff803e",
       "scripts/data/card_catalog.json": "5fb62ae6404d12ca5990b0cf958eb06668aa01f259287fa41916acd9d0fda4eb",
@@ -148,17 +148,15 @@
           "unconfirmed": false
         },
         {
-          "archetype": "",
+          "archetype": "红白·机动武斗传",
           "date": "2026-12-27",
           "event_id": "cn-2026-12-mainland-final",
           "event_type": "TOURNAMENT",
-          "isolate_reason": "missing_card_list",
           "player": "F91",
           "rank": 1,
-          "reason_zh": "缺少可按卡号计数的卡表。有照片也不能当成已分类样本。",
           "region": "中国",
           "source_url": "https://www.sina.cn/news/detail/5380859655881068.html",
-          "status": "isolated",
+          "status": "included",
           "store": "上海",
           "strong_event_id": "cn-2026-12-mainland-final",
           "unconfirmed": false
@@ -196,7 +194,7 @@
       }
     },
     "日本": {
-      "max_date": "2026-12-29",
+      "max_date": "2026-12-30",
       "min_date": "2026-08-01",
       "records": [
         {
@@ -46812,6 +46810,90 @@
           "status": "included",
           "store": "トイパラダイスBANBAN21 具志川店",
           "strong_event_id": "01MB0932TCA7XQK33NCMXPC10X",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB2VGF2FTGW90MNWQCH7D4K3",
+          "event_type": "NTC",
+          "player": "ヒラノ",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB2VGF2FTGW90MNWQCH7D4K3.html",
+          "status": "included",
+          "store": "マスターズギルド",
+          "strong_event_id": "01MB2VGF2FTGW90MNWQCH7D4K3",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB2VGF2FTGW90MNWQCH7D4K3",
+          "event_type": "NTC",
+          "player": "Ria",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB2VGF2FTGW90MNWQCH7D4K3.html",
+          "status": "included",
+          "store": "マスターズギルド",
+          "strong_event_id": "01MB2VGF2FTGW90MNWQCH7D4K3",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝绿·ν高达",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB35SRS5XNXA7JXGQNHEDE3X",
+          "event_type": "NTC",
+          "player": "Twenty",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB35SRS5XNXA7JXGQNHEDE3X.html",
+          "status": "included",
+          "store": "遊INGコマーシャルモール博多店",
+          "strong_event_id": "01MB35SRS5XNXA7JXGQNHEDE3X",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "绿紫·新吉翁",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB35SRS5XNXA7JXGQNHEDE3X",
+          "event_type": "NTC",
+          "player": "だもの",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB35SRS5XNXA7JXGQNHEDE3X.html",
+          "status": "included",
+          "store": "遊INGコマーシャルモール博多店",
+          "strong_event_id": "01MB35SRS5XNXA7JXGQNHEDE3X",
+          "unconfirmed": false
+        },
+        {
+          "archetype": "蓝绿·体系待确认",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB35T9X0RQR9YR8E591KK44V",
+          "event_type": "NTC",
+          "player": "カイリキー",
+          "rank": 1,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB35T9X0RQR9YR8E591KK44V.html",
+          "status": "included",
+          "store": "カードボックス福山店",
+          "strong_event_id": "01MB35T9X0RQR9YR8E591KK44V",
+          "unconfirmed": true
+        },
+        {
+          "archetype": "蓝白·强袭自由",
+          "date": "2026-12-30",
+          "event_id": "ntcd-01MB35T9X0RQR9YR8E591KK44V",
+          "event_type": "NTC",
+          "player": "しょへ",
+          "rank": 2,
+          "region": "日本",
+          "source_url": "https://gcg-stats.com/events/ntcd-01MB35T9X0RQR9YR8E591KK44V.html",
+          "status": "included",
+          "store": "カードボックス福山店",
+          "strong_event_id": "01MB35T9X0RQR9YR8E591KK44V",
           "unconfirmed": false
         }
       ],

@@ -294,6 +294,16 @@
       "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MARW8325G5V3PE0Q39M8JMX4.html",
       "verification": "公开页名次标签冲突，尚未独立核验",
       "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
+    },
+    {
+      "strong_event_id": "01MB35SRS5XNXA7JXGQNHEDE3X",
+      "player": "だもの",
+      "stored_rank": 2,
+      "date": "2026-12-30",
+      "store": "遊INGコマーシャルモール博多店",
+      "gcg_stats_url": "https://gcg-stats.com/events/ntcd-01MB35SRS5XNXA7JXGQNHEDE3X.html",
+      "verification": "公开页名次标签冲突，尚未独立核验",
+      "reason": "gcg-stats 公开页将该选手标为優勝，且同场出现两名優勝、两名準優勝；站点收录为 rank=2。未做独立店铺或选手原帖核验，不把自动采集当可用。按冲突隔离，不改判冠军，也不计入分母。"
     }
   ]
 }
